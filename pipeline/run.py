@@ -1,6 +1,6 @@
-"""매일 실행: 새 영상 분석 → 채점 갱신 → 바뀌었으면 커밋·푸시.
+"""매일 실행: Gemini 앱 결과 넣기 → (보조) 자막+Claude 분석 → 채점 갱신 → 바뀌었으면 커밋·푸시.
 
-사용: python pipeline/run.py [--push]
+사용: python pipeline/run.py [--push] [--gemini-only]   |   python pipeline/run.py --sync  (대기 목록 출력)
 """
 import json
 import os
@@ -146,7 +146,51 @@ def push_if_changed() -> None:
     print("push:", r.returncode, r.stderr.strip()[-300:])
 
 
+GEMINI_DIR = ROOT / ".cache" / "gemini"  # 크롬 Gemini 앱으로 받은 분석 JSON(<영상ID>.json)
+
+
+def sync_pending(limit: int = 5) -> None:
+    """RSS 를 확인해 새 영상을 대기로 넣고, 분석이 필요한 영상을 JSON 한 줄씩 출력한다."""
+    db = load()
+    known = {v["id"] for v in db["videos"]}
+    for v in analyze.fetch_feed():
+        if v["id"] not in known:
+            db["videos"].append({k: v[k] for k in ("id", "title", "publishedAt", "url", "thumbnail")} | {"status": "pending"})
+    save(db)
+    todo = [v for v in db["videos"] if v.get("status") != "ok"][:limit]
+    for v in todo:
+        print(json.dumps({"id": v["id"], "title": v["title"], "url": v["url"],
+                          "out": str(GEMINI_DIR / f"{v['id']}.json")}, ensure_ascii=False))
+    if not todo:
+        print("NONE")
+
+
+def import_gemini(db: dict) -> int:
+    """GEMINI_DIR 의 JSON 을 대기 영상에 넣는다. 넣은 파일은 done/ 으로 옮긴다."""
+    n = 0
+    byid = {v["id"]: v for v in db["videos"]}
+    for f in sorted(GEMINI_DIR.glob("*.json")):
+        v = byid.get(f.stem)
+        try:
+            data = json.loads(f.read_text(encoding="utf-8"))
+            if v is None or v.get("status") == "ok":
+                raise LookupError("대상 영상 없음 또는 이미 분석됨")
+            v["analysis"] = analyze._validate(data)
+            v.update(status="ok", analyzer="gemini-app", analyzedAt=now_iso())
+            v.pop("error", None)
+            print("Gemini 결과 넣음:", f.stem, v["title"])
+            n += 1
+        except Exception as e:
+            print("Gemini 결과 건너뜀:", f.name, type(e).__name__, str(e)[:200])
+        (GEMINI_DIR / "done").mkdir(exist_ok=True)
+        f.replace(GEMINI_DIR / "done" / f.name)
+    return n
+
+
 def main() -> None:
+    if "--sync" in sys.argv:
+        sync_pending()
+        return
     LOCK.parent.mkdir(parents=True, exist_ok=True)
     if LOCK.exists() and (datetime.now().timestamp() - LOCK.stat().st_mtime) < 3600:
         print("이미 실행 중")
@@ -155,7 +199,10 @@ def main() -> None:
     try:
         db = load()
         before = json.dumps(db, ensure_ascii=False, sort_keys=True)
-        process_new(db)
+        if GEMINI_DIR.exists():
+            import_gemini(db)
+        if "--gemini-only" not in sys.argv:  # Claude 예약 작업은 Gemini 결과만 넣고 자막 요청은 하지 않는다
+            process_new(db)
         regrade(db)
         summarize(db)
         if json.dumps(db, ensure_ascii=False, sort_keys=True) != before:
