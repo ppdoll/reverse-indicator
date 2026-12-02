@@ -1,0 +1,659 @@
+{
+ "videos": [
+  {
+   "id": "Y5QT5HjzQV8",
+   "title": "워런버핏 별세, 그의 가치투자 진짜 의미를 알려드립니다",
+   "publishedAt": "2026-12-02T03:36:37+00:00",
+   "url": "https://www.youtube.com/watch?v=Y5QT5HjzQV8",
+   "thumbnail": "https://i.ytimg.com/vi/Y5QT5HjzQV8/hqdefault.jpg",
+   "attempts": 1,
+   "hasTranscript": true,
+   "analysis": {
+    "summary": "워런 버핏의 별세를 애도하며, 버핏은 흔히 알려진 저PER·저PBR식 가치투자자가 아니라고 설명한다. 코카콜라와 시즈캔디 사례를 들어, 버핏은 고성장이 지속될 훌륭한 기업을 적정 가격에 사서 미래 가치를 보고 투자했다고 말한다. 또 전환사채와 신주인수권부사채 같은 안전장치를 활용했다고 정리한다.",
+    "oneLiner": "버핏은 저평가주가 아닌 고성장 기업 투자자",
+    "mood": "neutral",
+    "predictions": []
+   },
+   "status": "ok",
+   "analyzedAt": "2026-12-02T05:31:38+00:00"
+  },
+  {
+   "id": "qDkzWrj3E1Y",
+   "title": "앞으로 해운업계 큰 변화가 옵니다(ft.이대진 대표 2부)",
+   "publishedAt": "2026-11-30T04:39:47+00:00",
+   "url": "https://www.youtube.com/watch?v=qDkzWrj3E1Y",
+   "thumbnail": "https://i.ytimg.com/vi/qDkzWrj3E1Y/hqdefault.jpg",
+   "attempts": 1,
+   "hasTranscript": true,
+   "analysis": {
+    "summary": "이대진 대표는 중동·홍해·흑해·파나마 등 해상 통로 불안으로 컨테이너선, 탱커, 카캐리어, 특수선까지 모든 선종이 공급망 이슈 때문에 호황이라고 설명합니다. 한국 조선업은 실적이 최소 2~3년 좋겠지만 중국의 저가 수주 공세와 호재 선반영 탓에 주가가 부진하다고 봅니다. LNG는 AI 전력 수요로 중장기 수요가 있고, 북극항로와 그림자 선단은 제재 속에서 무역 패턴이 바뀌는 현상으로 풀이합니다. 다만 특정 종목이나 지수의 방향을 분명히 제시하지는 않습니다.",
+    "oneLiner": "해운은 공급망 이슈로 호황, 조선은 중국 경쟁이 변수",
+    "mood": "neutral",
+    "predictions": []
+   },
+   "status": "ok",
+   "analyzedAt": "2026-12-02T05:31:49+00:00"
+  },
+  {
+   "id": "R_iGn4e5EtE",
+   "title": "증안펀드 긴급회의 20조로 상향발표 하나?",
+   "publishedAt": "2026-11-30T01:28:40+00:00",
+   "url": "https://www.youtube.com/watch?v=R_iGn4e5EtE",
+   "thumbnail": "https://i.ytimg.com/vi/R_iGn4e5EtE/hqdefault.jpg",
+   "attempts": 1,
+   "hasTranscript": true,
+   "analysis": {
+    "summary": "화자는 금융권 긴급회의에서 증안펀드 10조 원 가동이 12월부터 발표되고, 20조 원까지 상향될 가능성도 있다고 봅니다. 규모보다 하락장에 원군이 온다는 심리가 중요하며, 12월 FOMC 전까지 약 일주일은 악재가 적어 증시가 오를 수 있다고 말합니다. 다만 금리 인상과 매파적 발언, 젠슨 황 청문회 등은 변수로 꼽고, 정부 개입선 부근에서는 저점 매수 가능성이 높다고 봅니다.",
+    "oneLiner": "증안펀드 기대감에 단기 강세, 저점 매수 가능성",
+    "mood": "bullish",
+    "predictions": [
+     {
+      "target": "코스피",
+      "symbol": "^KS11",
+      "direction": "up",
+      "confidence": 4,
+      "reason": "증안펀드 가동 기대감과 FOMC 전 안전 구간 덕분에 증시가 오를 수 있고, 하루 3,000억 원씩 매수하면 7,000까지도 기대할 수 있다고 말했습니다.",
+      "base": {
+       "date": "2026-11-27",
+       "close": 4915.68
+      },
+      "grades": {
+       "d1": {
+        "date": "2026-11-30",
+        "close": 5221.17,
+        "changePct": 6.21,
+        "hit": true
+       }
+      }
+     },
+     {
+      "target": "SK하이닉스",
+      "symbol": "000660.KS",
+      "direction": "up",
+      "confidence": 3,
+      "reason": "증안펀드 기대감과 미국 증시 상승이 겹치며 하이닉스가 7% 넘게 오르는 강세장이 나타나고 있다고 언급했습니다.",
+      "base": {
+       "date": "2026-11-27",
+       "close": 1110000.0
+      },
+      "grades": {
+       "d1": {
+        "date": "2026-11-30",
+        "close": 1237000.0,
+        "changePct": 11.44,
+        "hit": true
+       }
+      }
+     },
+     {
+      "target": "삼성전자",
+      "symbol": "005930.KS",
+      "direction": "up",
+      "confidence": 3,
+      "reason": "증안펀드 기대감으로 삼성전자가 3% 넘게 오르는 강세를 보이고 있으며, 지수가 시가총액 비중대로 구성될 가능성이 높다고 했습니다.",
+      "base": {
+       "date": "2026-11-27",
+       "close": 179100.0
+      },
+      "grades": {
+       "d1": {
+        "date": "2026-11-30",
+        "close": 191700.0,
+        "changePct": 7.04,
+        "hit": true
+       }
+      }
+     }
+    ]
+   },
+   "status": "ok",
+   "analyzedAt": "2026-12-02T05:31:57+00:00"
+  },
+  {
+   "id": "SAIPXfFPoZM",
+   "title": "국민연금 202조 손실 지금은 더 심각합니다",
+   "publishedAt": "2026-11-29T04:41:19+00:00",
+   "url": "https://www.youtube.com/watch?v=SAIPXfFPoZM",
+   "thumbnail": "https://i.ytimg.com/vi/SAIPXfFPoZM/hqdefault.jpg",
+   "attempts": 1,
+   "hasTranscript": true,
+   "analysis": {
+    "summary": "국민연금 적립금이 6월 말 1,865조에서 9월 말 1,663조로 202조 줄었고, 이후 코스피가 5,000선까지 무너지고 나스닥도 고점 대비 15% 가까이 하락해 11월 말 기준 손실은 더 클 것으로 추정합니다. 상승장에서 국내 주식 비중을 늘리고 매도하지 않은 점을 아쉬운 결과로 짚으며, 연금 지출이 늘고 있어 투자 수익이 중요하다고 말합니다. 다만 투자는 미래를 단정할 수 없고 지금이 바닥일 수도 있다고 덧붙입니다.",
+    "oneLiner": "국민연금 손실 더 클 듯, 다만 지금이 바닥일 수도",
+    "mood": "neutral",
+    "predictions": []
+   },
+   "status": "ok",
+   "analyzedAt": "2026-12-02T05:32:04+00:00"
+  },
+  {
+   "id": "nW6aYMX3uQE",
+   "title": "강남 집값 결국 못 잡습니다(ft.김제경 박사 1부)",
+   "publishedAt": "2026-11-28T10:01:10+00:00",
+   "url": "https://www.youtube.com/watch?v=nW6aYMX3uQE",
+   "thumbnail": "https://i.ytimg.com/vi/nW6aYMX3uQE/hqdefault.jpg",
+   "attempts": 1,
+   "hasTranscript": true,
+   "analysis": {
+    "summary": "영상은 강남 3구·용산은 규제와 세제 개편으로 가격이 눌리지만, 경기 남부와 서울 외곽·마포·성동 등은 풍선효과로 상승세가 이어지고 있다고 본다. 2027년 매물이 일시적으로 나오더라도 2028년에는 매물이 잠겨 집값이 오를 수 있다고 전망한다. 다주택자와 임대 공급이 줄어 전세·월세도 계속 오를 것으로 본다.",
+    "oneLiner": "강남은 눌려도 주변 집값·전월세는 계속 오른다",
+    "mood": "neutral",
+    "predictions": []
+   },
+   "status": "ok",
+   "analyzedAt": "2026-12-02T05:32:10+00:00"
+  },
+  {
+   "id": "tA42vZWzq14",
+   "title": "유럽이 가난해진 진짜 이유(ft.손진석 기자 2부)",
+   "publishedAt": "2026-11-27T09:45:48+00:00",
+   "url": "https://www.youtube.com/watch?v=tA42vZWzq14",
+   "thumbnail": "https://i.ytimg.com/vi/tA42vZWzq14/hqdefault.jpg",
+   "attempts": 1,
+   "hasTranscript": true,
+   "analysis": {
+    "summary": "손진석 기자는 유럽이 2010년대 모바일·소프트웨어 혁신기에 제조업과 기존 방식에 안주하며 뒤처졌고, 중국과의 무역 적자와 과도한 복지·규제, 이민 문제가 겹쳐 쇠퇴했다고 진단한다. 영국의 브렉시트 후회와 유로 체제의 구조적 모순도 짚었고, 유로화는 부작용에도 유지되겠지만 유럽의 위상 반등은 어렵다고 본다. 특정 상장 자산의 방향 제시는 없고, 유럽이 잘 되는 게 한국에 좋다는 정도의 언급에 그친다.",
+    "oneLiner": "유럽은 구조적 한계로 반등 어렵지만 급락도 없다",
+    "mood": "neutral",
+    "predictions": []
+   },
+   "status": "ok",
+   "analyzedAt": "2026-12-02T05:32:17+00:00"
+  },
+  {
+   "id": "e7SEu2rDKfE",
+   "title": "내년 이 업종에 투자해야만 합니다(ft.차영주 소장 2부)",
+   "publishedAt": "2026-11-27T04:23:43+00:00",
+   "url": "https://www.youtube.com/watch?v=e7SEu2rDKfE",
+   "thumbnail": "https://i.ytimg.com/vi/e7SEu2rDKfE/hqdefault.jpg",
+   "attempts": 1,
+   "hasTranscript": true,
+   "analysis": {
+    "summary": "차영주 소장은 보안주·한한령주·로봇주 순환매는 곧 마무리될 수 있다고 보고, 내년에는 AI 모멘텀 안에서 전력 인프라(변압기·전선)가 가장 유리하다고 주장한다. 데이터센터가 늘면 전력 수요가 따라오고, 트럼프의 행정명령으로 데이터센터 업체의 전력 직접 조달 수요가 커졌다는 근거를 든다. 로봇주는 이익이 나는 일부 기업에 한해 소액 단기 트레이딩만 유효하다고 보며, 내년 증시는 선저후고로 반도체·AI 중심의 반등을 기대하되 레버리지는 피하라고 권한다.",
+    "oneLiner": "내년엔 AI 모멘텀 속 전력 인프라가 유망하다",
+    "mood": "bullish",
+    "predictions": [
+     {
+      "target": "효성중공업",
+      "symbol": "298040.KS",
+      "direction": "up",
+      "confidence": 4,
+      "reason": "전력 인프라 상승의 페이스메이커 역할을 할 것이며 데이터센터 수주가 들어오고 있다고 본다.",
+      "base": {
+       "date": "2026-11-26",
+       "close": 1613000.0
+      },
+      "grades": {
+       "d1": {
+        "date": "2026-11-27",
+        "close": 1724000.0,
+        "changePct": 6.88,
+        "hit": true
+       },
+       "d3": {
+        "date": "2026-12-01",
+        "close": 1985000.0,
+        "changePct": 23.06,
+        "hit": true
+       }
+      }
+     },
+     {
+      "target": "LS일렉트릭",
+      "symbol": "010120.KS",
+      "direction": "up",
+      "confidence": 4,
+      "reason": "기존 전력회사 수주에 더해 데이터센터 수주가 들어오고 있어 변압기·전력 인프라 투자 대상으로 언급했다.",
+      "base": {
+       "date": "2026-11-26",
+       "close": 113400.0
+      },
+      "grades": {
+       "d1": {
+        "date": "2026-11-27",
+        "close": 121700.0,
+        "changePct": 7.32,
+        "hit": true
+       },
+       "d3": {
+        "date": "2026-12-01",
+        "close": 141300.0,
+        "changePct": 24.6,
+        "hit": true
+       }
+      }
+     },
+     {
+      "target": "로보티즈",
+      "symbol": "108490.KQ",
+      "direction": "up",
+      "confidence": 2,
+      "reason": "차트가 안정적이고 외국인·기관 수급이 들어와 단기 트레이딩은 유효하다고 보지만, 소액 분산 투자 수준으로 제한했다.",
+      "base": {
+       "date": "2026-11-26",
+       "close": 280500.0
+      },
+      "grades": {
+       "d1": {
+        "date": "2026-11-27",
+        "close": 302500.0,
+        "changePct": 7.84,
+        "hit": true
+       },
+       "d3": {
+        "date": "2026-12-01",
+        "close": 299500.0,
+        "changePct": 6.77,
+        "hit": true
+       }
+      }
+     }
+    ]
+   },
+   "status": "ok",
+   "analyzedAt": "2026-12-02T05:32:27+00:00"
+  },
+  {
+   "id": "TjX-NU2soQ4",
+   "title": "삼성전자 지금 사야하는 이유(ft.차영주 소장 1부)",
+   "publishedAt": "2026-11-27T00:19:01+00:00",
+   "url": "https://www.youtube.com/watch?v=TjX-NU2soQ4",
+   "thumbnail": "https://i.ytimg.com/vi/TjX-NU2soQ4/hqdefault.jpg",
+   "attempts": 1,
+   "hasTranscript": true,
+   "analysis": {
+    "summary": "차영주 소장은 젠슨 황 복귀 후 반등은 공매도 숏커버링 성격이 강하고, AI 거품 우려와 신용 로스컷 등 수급 꼬임으로 변동성이 크다고 진단한다. 데이터 센터 리스크는 사소한 걱정이며 삼성전자·하이닉스는 재고 증가나 매출 감소가 없고 증설 중이라 수요가 충분하다고 본다. 바닥권(삼성전자 20만 원, 하이닉스 120만 원)을 살짝 깬 현 구간은 과매도 구간으로 적극 매수 구간이되, 신용 투자는 금물이고 분할 접근이 좋다고 말한다.",
+    "oneLiner": "삼성전자·하이닉스 과매도, 신용 없이 분할 매수 구간",
+    "mood": "bullish",
+    "predictions": [
+     {
+      "target": "삼성전자",
+      "symbol": "005930.KS",
+      "direction": "up",
+      "confidence": 4,
+      "reason": "바닥권 20만 원을 살짝 깬 과매도 구간이며 배당금 재투자와 월급 수급, 주주환원 기대로 적극 매수 구간이라고 말한다.",
+      "base": {
+       "date": "2026-11-26",
+       "close": 171300.0
+      },
+      "grades": {
+       "d1": {
+        "date": "2026-11-27",
+        "close": 179100.0,
+        "changePct": 4.55,
+        "hit": true
+       },
+       "d3": {
+        "date": "2026-12-01",
+        "close": 193200.0,
+        "changePct": 12.78,
+        "hit": true
+       }
+      }
+     },
+     {
+      "target": "SK하이닉스",
+      "symbol": "000660.KS",
+      "direction": "up",
+      "confidence": 4,
+      "reason": "바닥권 120만 원을 살짝 깬 과매도 구간이고 증설과 메모리 가격 인상 등 수요 징후가 확실하다고 본다.",
+      "base": {
+       "date": "2026-11-26",
+       "close": 1053000.0
+      },
+      "grades": {
+       "d1": {
+        "date": "2026-11-27",
+        "close": 1110000.0,
+        "changePct": 5.41,
+        "hit": true
+       },
+       "d3": {
+        "date": "2026-12-01",
+        "close": 1260000.0,
+        "changePct": 19.66,
+        "hit": true
+       }
+      }
+     }
+    ]
+   },
+   "status": "ok",
+   "analyzedAt": "2026-12-02T05:32:33+00:00"
+  },
+  {
+   "id": "44WCzqM6tHM",
+   "title": "그래도 반도체주를 사야 합니다(ft.김장열 센터장 1부)",
+   "publishedAt": "2026-11-26T10:07:14+00:00",
+   "url": "https://www.youtube.com/watch?v=44WCzqM6tHM",
+   "thumbnail": "https://i.ytimg.com/vi/44WCzqM6tHM/hqdefault.jpg",
+   "attempts": 1,
+   "hasTranscript": true,
+   "analysis": {
+    "summary": "화자는 데이터센터 규제 갈등과 엔비디아 CEO 리스크로 반도체주가 과도하게 빠졌다고 본다. 하이닉스는 28~29년 이익 반토막을 가정해도 PER이 약 3.3배라 저평가이고, 단기 반등은 나오겠지만 타이밍은 어렵다고 말한다. 내년 3~4월이 분기점이며, 안전하게 가려면 빅테크(구글)나 엔트로픽, 마이크론을 보라고 한다.",
+    "oneLiner": "반도체 과매도 반등 유력, 단 내년 3~4월이 분수령",
+    "mood": "bullish",
+    "predictions": [
+     {
+      "target": "SK하이닉스",
+      "symbol": "000660.KS",
+      "direction": "up",
+      "confidence": 3,
+      "reason": "28~29년 이익 반토막을 가정해도 PER 3.3배로 이미 과도하게 빠졌고, 데이터센터 협의가 풀리면 반등한다고 봤다.",
+      "base": {
+       "date": "2026-11-26",
+       "close": 1053000.0
+      },
+      "grades": {
+       "d1": {
+        "date": "2026-11-27",
+        "close": 1110000.0,
+        "changePct": 5.41,
+        "hit": true
+       },
+       "d3": {
+        "date": "2026-12-01",
+        "close": 1260000.0,
+        "changePct": 19.66,
+        "hit": true
+       }
+      }
+     },
+     {
+      "target": "코스피",
+      "symbol": "^KS11",
+      "direction": "up",
+      "confidence": 3,
+      "reason": "PBR 0.84배로 금융위기 수준까지 빠져 반등이 나올 것이며, 증안기금 투입 가능성도 언급했다.",
+      "base": {
+       "date": "2026-11-26",
+       "close": 4711.21
+      },
+      "grades": {
+       "d1": {
+        "date": "2026-11-27",
+        "close": 4915.68,
+        "changePct": 4.34,
+        "hit": true
+       },
+       "d3": {
+        "date": "2026-12-01",
+        "close": 5284.58,
+        "changePct": 12.17,
+        "hit": true
+       }
+      }
+     },
+     {
+      "target": "구글(알파벳)",
+      "symbol": "GOOGL",
+      "direction": "up",
+      "confidence": 3,
+      "reason": "데이터센터, 모델, 칩을 모두 갖고 있고 엔비디아 약세의 반사이익도 있어 안전하게 사기 좋다고 했다.",
+      "base": {
+       "date": "2026-11-25",
+       "close": 273.1
+      },
+      "grades": {
+       "d1": {
+        "date": "2026-11-27",
+        "close": 274.96,
+        "changePct": 0.68,
+        "hit": true
+       },
+       "d3": {
+        "date": "2026-12-01",
+        "close": 299.98,
+        "changePct": 9.84,
+        "hit": true
+       }
+      }
+     }
+    ]
+   },
+   "status": "ok",
+   "analyzedAt": "2026-12-02T05:32:42+00:00"
+  },
+  {
+   "id": "WidcNUel08U",
+   "title": "지금 주식은 이 업종에 투자해야 삽니다(ft.김장열 센터장 2부)",
+   "publishedAt": "2026-11-26T04:50:45+00:00",
+   "url": "https://www.youtube.com/watch?v=WidcNUel08U",
+   "thumbnail": "https://i.ytimg.com/vi/WidcNUel08U/hqdefault.jpg",
+   "attempts": 1,
+   "hasTranscript": true,
+   "analysis": {
+    "summary": "김장열 센터장은 AI가 불확실해 수급이 비AI 업종으로 빠르게 순환하고 있다고 본다. 환율·중국 영향이 적고 미국·유럽 수출 성장과 낮은 밸류에 주목해 화장품(에이피알 등)을 주력으로 보유 중이라고 밝혔다. 항공(대한항공)은 유가 하락 수혜지만 이미 많이 올라 좋은 매수 시점은 지났다고 보며, 금융주는 견조하되 적극 매수 근거는 애매하다고 평가했다. 시장은 내년 2~3월을 분기점으로 보고 천천히 오르는 흐름이 낫다고 했다.",
+    "oneLiner": "AI 외 순환매 속 화장품 선호, 항공은 이미 많이 올랐다",
+    "mood": "neutral",
+    "predictions": [
+     {
+      "target": "에이피알",
+      "symbol": "278470.KS",
+      "direction": "up",
+      "confidence": 4,
+      "reason": "내년 기준 PER 12~13배에 EPS 성장률 컨센서스 40%로 싸고, 미국·유럽 수출이 좋아 확실하게 보며 먹고 죽겠다고 말했다.",
+      "base": {
+       "date": "2026-11-25",
+       "close": 292000.0
+      },
+      "grades": {
+       "d1": {
+        "date": "2026-11-26",
+        "close": 298500.0,
+        "changePct": 2.23,
+        "hit": true
+       },
+       "d3": {
+        "date": "2026-11-30",
+        "close": 306500.0,
+        "changePct": 4.97,
+        "hit": true
+       }
+      }
+     }
+    ]
+   },
+   "status": "ok",
+   "analyzedAt": "2026-12-02T05:32:50+00:00"
+  },
+  {
+   "id": "F3o0QUHU62E",
+   "title": "오히려 지금은 이 주식을 노립니다(ft.신현욱 작가 2부)",
+   "publishedAt": "2026-11-24T09:09:11+00:00",
+   "url": "https://www.youtube.com/watch?v=F3o0QUHU62E",
+   "thumbnail": "https://i.ytimg.com/vi/F3o0QUHU62E/hqdefault.jpg",
+   "attempts": 1,
+   "hasTranscript": true,
+   "analysis": {
+    "summary": "신현욱 작가는 AI 관련주가 많이 하락해 증시가 하락해도 돌아올 수 있는 자리라고 보고, 추가 매수 여력이 있다면 반도체 중소형주와 파운드리 관련주를 볼 만하다고 말합니다. AI가 아닌 섹터로는 내년 국가 정책(페노메논)과 공연장 건립 등의 영향으로 엔터를 꼽았고, SM과 JYP를 추적 대상으로 언급했습니다. 리스크 관리로 현금 30%를 유지하고 종목당 투자 한도를 두며, 3년 적자 종목은 제외하라고 조언합니다.",
+    "oneLiner": "AI 낙폭 과대, 반도체 중소형과 엔터를 노려라",
+    "mood": "bullish",
+    "predictions": [
+     {
+      "target": "JYP Ent.",
+      "symbol": "035900.KQ",
+      "direction": "up",
+      "confidence": 3,
+      "reason": "박진영 대표가 참여하는 페노메논 정책의 수혜가 먼저 갈 수 있고 경영권 관련 노이즈도 있어 계속 추적한다고 했습니다.",
+      "base": {
+       "date": "2026-11-24",
+       "close": 46700.0
+      },
+      "grades": {
+       "d1": {
+        "date": "2026-11-25",
+        "close": 46550.0,
+        "changePct": -0.32,
+        "hit": false
+       },
+       "d3": {
+        "date": "2026-11-27",
+        "close": 50100.0,
+        "changePct": 7.28,
+        "hit": true
+       },
+       "d5": {
+        "date": "2026-12-01",
+        "close": 49050.0,
+        "changePct": 5.03,
+        "hit": true
+       }
+      }
+     },
+     {
+      "target": "SM엔터테인먼트",
+      "symbol": "041510.KQ",
+      "direction": "up",
+      "confidence": 3,
+      "reason": "사계절 콘서트가 가능하고 안타를 다 칠 수 있는 회사라며 엔터 정책 수혜 후보로 꼽았습니다.",
+      "base": {
+       "date": "2026-11-24",
+       "close": 95900.0
+      },
+      "grades": {
+       "d1": {
+        "date": "2026-11-25",
+        "close": 96300.0,
+        "changePct": 0.42,
+        "hit": true
+       },
+       "d3": {
+        "date": "2026-11-27",
+        "close": 100400.0,
+        "changePct": 4.69,
+        "hit": true
+       },
+       "d5": {
+        "date": "2026-12-01",
+        "close": 96000.0,
+        "changePct": 0.1,
+        "hit": true
+       }
+      }
+     }
+    ]
+   },
+   "status": "ok",
+   "analyzedAt": "2026-12-02T05:32:58+00:00"
+  },
+  {
+   "id": "DQv9N_UeY0k",
+   "title": "근데 젠슨 황 돌아온다는데요? (땡큐 황)",
+   "publishedAt": "2026-11-23T10:00:11+00:00",
+   "url": "https://www.youtube.com/watch?v=DQv9N_UeY0k",
+   "thumbnail": "https://i.ytimg.com/vi/DQv9N_UeY0k/hqdefault.jpg",
+   "attempts": 1,
+   "hasTranscript": true,
+   "analysis": {
+    "summary": "영상은 연준의 12월 빅스텝 예고, 엔비디아 순환금융 고리에 대한 우려, 미국의 대중국 칩 규제 강화, 삼성전자·SK하이닉스·마이크론 대상 가격 담합 집단소송 본격화 등 반도체 업종의 악재를 나열한다. 데이터센터 증설이 늦어지면 반도체 수요에도 영향이 있을 수 있다고 짚는다. 마지막에는 결론 없이 시청자에게 의견을 묻는다.",
+    "oneLiner": "반도체 투자 괜찮을까? 악재 나열, 결론은 열어둠",
+    "mood": "bearish",
+    "predictions": []
+   },
+   "status": "ok",
+   "analyzedAt": "2026-12-02T05:33:04+00:00"
+  },
+  {
+   "id": "xqJaSkWIQiM",
+   "title": "4년 만에 17억 만든 비법. 저는 이때만 투자합니다(ft.신현욱 작가 1부)",
+   "publishedAt": "2026-11-23T08:35:20+00:00",
+   "url": "https://www.youtube.com/watch?v=xqJaSkWIQiM",
+   "thumbnail": "https://i.ytimg.com/vi/xqJaSkWIQiM/hqdefault.jpg",
+   "attempts": 1,
+   "hasTranscript": true,
+   "analysis": {
+    "summary": "전업투자자 신현욱 작가는 현재 코스피가 5,000선을 내주고 유동성이 마른 장세라 새로운 시도를 하면 오히려 피해를 볼 수 있다고 진단한다. 거래대금을 10분의 1로 줄였다고 말하며, 재료(정책) 중심의 중소형주 매매와 분할 매도, 현금 30% 비축, 종목별 비중 제한을 투자 원칙으로 소개한다. 향후 박스권 장세가 오면 중소형주가 유리하다고 보지만 특정 종목이나 지수의 방향을 단정하지는 않는다.",
+    "oneLiner": "유동성 마른 지옥장, 시도보다 관망이 낫다",
+    "mood": "neutral",
+    "predictions": []
+   },
+   "status": "ok",
+   "analyzedAt": "2026-12-02T05:33:11+00:00"
+  },
+  {
+   "id": "DrhAL9oZuDo",
+   "title": "진짜 이러다 연쇄 부도 나면...🤦‍♀️",
+   "publishedAt": "2026-11-23T02:21:07+00:00",
+   "url": "https://www.youtube.com/watch?v=DrhAL9oZuDo",
+   "thumbnail": "https://i.ytimg.com/vi/DrhAL9oZuDo/hqdefault.jpg",
+   "attempts": 1,
+   "hasTranscript": true,
+   "analysis": {
+    "summary": "하이퍼스케일러만으로 AI 수요를 감당하기 어려워 AI 전용 GPU 렌털 업체인 네오클라우드가 등장했다고 설명한다. 대표 기업 코어위브는 미래 수익을 믿고 회사채로 데이터센터를 지어, 연간 현금 창출액의 9배가 넘는 빚을 안았다고 한다. 고금리로 회사채 금리가 최고 15%까지 오르는 등 고객사 하나만 파산해도 연쇄 부도가 날 수 있다고 우려하며, AI 투자가 안전한지 시청자에게 묻는다.",
+    "oneLiner": "네오클라우드 부채 부담, 연쇄 부도 위험 경고",
+    "mood": "bearish",
+    "predictions": [
+     {
+      "target": "코어위브",
+      "symbol": "CRWV",
+      "direction": "down",
+      "confidence": 3,
+      "reason": "연간 현금 창출액의 9배가 넘는 부채와 최고 15%까지 오른 회사채 금리로 연쇄 부도 위험이 있다고 지적했다.",
+      "base": {
+       "date": "2026-11-20",
+       "close": 39.51
+      },
+      "grades": {
+       "d1": {
+        "date": "2026-11-23",
+        "close": 48.33,
+        "changePct": 22.32,
+        "hit": false
+       },
+       "d3": {
+        "date": "2026-11-25",
+        "close": 42.57,
+        "changePct": 7.74,
+        "hit": false
+       },
+       "d5": {
+        "date": "2026-11-30",
+        "close": 47.96,
+        "changePct": 21.39,
+        "hit": false
+       }
+      }
+     }
+    ]
+   },
+   "status": "ok",
+   "analyzedAt": "2026-12-02T05:33:19+00:00"
+  },
+  {
+   "id": "KWXQCSu9ZGo",
+   "title": "5억 주고 산 이 지역이 20억 원 가는 이유 (ft.김학렬 소장 2부)",
+   "publishedAt": "2026-11-22T22:49:13+00:00",
+   "url": "https://www.youtube.com/watch?v=KWXQCSu9ZGo",
+   "thumbnail": "https://i.ytimg.com/vi/KWXQCSu9ZGo/hqdefault.jpg",
+   "attempts": 1,
+   "hasTranscript": true,
+   "analysis": {
+    "summary": "김학렬 소장은 개정판 『이제부터는 오를 곳만 오른다』를 소개하며, 반도체 등 경기 남부 일자리 확대로 동탄·수지·영통·평택 등이 선호지로 부상했다고 설명한다. 세종시와 고양시는 다시 주목할 만하고, 인프라가 갖춰진 1기 신도시는 재건축 기대로 5억대 구축도 진입할 만하다고 본다. 상급지 갈아타기는 대출 규제가 강하므로 자금 계획을 정확히 세워야 한다고 조언한다. 부동산 이야기가 중심이라 상장 자산에 대한 직접적인 방향 언급은 없다.",
+    "oneLiner": "경기 남부와 1기 신도시 중심으로 오를 곳만 오른다",
+    "mood": "neutral",
+    "predictions": []
+   },
+   "status": "ok",
+   "analyzedAt": "2026-12-02T05:33:26+00:00"
+  }
+ ],
+ "stats": {
+  "d1": {
+   "graded": 15,
+   "hits": 13,
+   "misses": 2
+  },
+  "d3": {
+   "graded": 12,
+   "hits": 11,
+   "misses": 1
+  },
+  "d5": {
+   "graded": 3,
+   "hits": 2,
+   "misses": 1
+  }
+ },
+ "updatedAt": "2026-12-02T05:33:30+00:00"
+}
