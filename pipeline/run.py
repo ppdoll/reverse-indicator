@@ -43,6 +43,8 @@ def process_new(db: dict) -> int:
     known = {v["id"]: v for v in db["videos"]}
     changed = 0
     fetched = 0
+    use_gemini = analyze.gemini_key() is not None  # 1순위: Gemini 가 유튜브 영상을 직접 분석
+    transcript_blocked = False
     for v in analyze.fetch_feed():
         cur = known.get(v["id"])
         if cur and (cur.get("status") == "ok" or cur.get("attempts", 0) >= MAX_ATTEMPTS):
@@ -53,6 +55,25 @@ def process_new(db: dict) -> int:
             db["videos"].append(entry)
             known[v["id"]] = entry
             changed += 1
+
+        if use_gemini:
+            print(f"Gemini 분석: {v['publishedAt'][:16]} {v['title']}")
+            try:
+                a = analyze.analyze_gemini(v)
+                entry["analyzerModel"] = a.pop("model")
+                entry.update(analysis=a, status="ok", analyzer="gemini-api", analyzedAt=now_iso())
+                entry.pop("error", None)
+                changed += 1
+                continue
+            except analyze.GeminiQuota as e:
+                print("Gemini 할당량 소진 — 이번 실행은 자막+Claude 로 이어간다:", e)
+                use_gemini = False
+            except Exception as e:
+                print(f"  Gemini 오류 → 자막+Claude 로 시도: {type(e).__name__}: {str(e)[:200]}")
+
+        # 2순위: 자막을 받아 Claude 로 분석
+        if transcript_blocked:
+            continue
         needs_network = not analyze.has_cached_transcript(v["id"])
         if needs_network and fetched >= MAX_FETCH_PER_RUN:
             continue  # 몰아서 요청하면 차단되므로 다음 실행으로 미룬다
@@ -64,8 +85,11 @@ def process_new(db: dict) -> int:
         try:
             transcript = analyze.fetch_transcript(v["id"])
         except analyze.Blocked:
-            print("유튜브 차단 응답 — 이번 실행은 여기서 멈춘다")
-            break
+            print("유튜브 자막 차단 응답 — 이번 실행에선 자막 요청을 멈춘다")
+            transcript_blocked = True
+            if not use_gemini:
+                break
+            continue
         entry["attempts"] = entry.get("attempts", 0) + 1
         try:
             entry["hasTranscript"] = transcript is not None
@@ -74,6 +98,7 @@ def process_new(db: dict) -> int:
                 entry["status"] = "pending"
             else:
                 entry["analysis"] = analyze.analyze(v, transcript)
+                entry["analyzer"] = "claude"
                 entry["status"] = "ok"
                 entry["analyzedAt"] = now_iso()
         except Exception as e:

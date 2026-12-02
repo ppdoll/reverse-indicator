@@ -106,6 +106,101 @@ SYSTEM = """너는 주식 유튜브 영상의 자막을 읽고, 화자가 시장
 - 요약은 담백하게, 화자를 조롱하지 않는다. 모든 문장은 한국어."""
 
 
+#
+# Gemini API: 유튜브 링크를 그대로 넘기면 구글 쪽에서 영상을 보고 분석한다(자막 차단과 무관).
+# 키는 환경변수 GEMINI_API_KEY 또는 저장소 루트의 .env(커밋하지 않음)에서 읽는다.
+#
+GEMINI_MODELS = ["gemini-3.8-flash", "gemini-3.5-flash-lite", "gemini-2.5-flash"]
+
+
+class GeminiQuota(Exception):
+    """오늘 쓸 수 있는 Gemini 할당량을 다 썼다."""
+
+
+def gemini_key() -> str | None:
+    import os
+    if os.environ.get("GEMINI_API_KEY"):
+        return os.environ["GEMINI_API_KEY"].strip()
+    env = ROOT / ".env"
+    if env.exists():
+        for line in env.read_text(encoding="utf-8-sig").splitlines():
+            k, _, v = line.partition("=")
+            if k.strip() == "GEMINI_API_KEY" and v.strip():
+                return v.strip().strip('"').strip("'")
+    return None
+
+
+def _validate(d: dict) -> dict:
+    out = {
+        "summary": str(d["summary"]).strip(),
+        "oneLiner": str(d["oneLiner"]).strip(),
+        "mood": d["mood"] if d.get("mood") in ("bullish", "bearish", "neutral") else "neutral",
+        "predictions": [],
+    }
+    for p in (d.get("predictions") or [])[:3]:
+        if p.get("direction") not in ("up", "down") or not p.get("symbol") or not p.get("target"):
+            continue
+        out["predictions"].append({
+            "target": str(p["target"]).strip(),
+            "symbol": str(p["symbol"]).strip(),
+            "direction": p["direction"],
+            "confidence": min(5, max(1, int(p.get("confidence", 3)))),
+            "reason": str(p.get("reason", "")).strip(),
+        })
+    if not out["summary"]:
+        raise ValueError("빈 요약")
+    return out
+
+
+def analyze_gemini(video: dict) -> dict:
+    import urllib.error
+    key = gemini_key()
+    if not key:
+        raise RuntimeError("GEMINI_API_KEY 없음")
+    prompt = (
+        f"제목: {video['title']}\n게시: {video['publishedAt']}\n\n"
+        "이 영상을 직접 보고(음성 기준) 시장 예측을 정리해라. 영상을 볼 수 없으면 "
+        '{"error": "확인 불가"} 만 출력한다. 볼 수 있으면 아래 스키마의 JSON 하나만 출력한다.\n'
+        + json.dumps(SCHEMA, ensure_ascii=False)
+    )
+    body = {
+        "systemInstruction": {"parts": [{"text": SYSTEM}]},
+        "contents": [{"parts": [
+            {"fileData": {"fileUri": video["url"], "mimeType": "video/*"}},
+            {"text": prompt},
+        ]}],
+        "generationConfig": {"responseMimeType": "application/json", "temperature": 0.2,
+                             "mediaResolution": "MEDIA_RESOLUTION_LOW"},
+    }
+    last = None
+    for model in GEMINI_MODELS:
+        req = urllib.request.Request(
+            f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
+            data=json.dumps(body).encode("utf-8"),
+            headers={"Content-Type": "application/json", "x-goog-api-key": key},
+        )
+        try:
+            with urllib.request.urlopen(req, timeout=600) as r:
+                res = json.loads(r.read().decode("utf-8"))
+        except urllib.error.HTTPError as e:
+            last = f"{model}: HTTP {e.code} {e.read().decode('utf-8', 'replace')[:200]}"
+            print("  Gemini 실패", last)
+            if e.code in (429, 404, 503):
+                continue  # 할당량·모델 없음·과부하면 다음 모델
+            if e.code in (400, 401, 403) and "key" in last.lower():
+                raise GeminiQuota(f"API 키 문제: {last}") from e  # 이번 실행에선 Gemini 를 끈다
+            raise RuntimeError(last) from e
+        text = "".join(p.get("text", "") for p in res["candidates"][0]["content"]["parts"])
+        m = re.search(r"\{.*\}", text, re.S)
+        data = json.loads(m.group(0) if m else text)
+        if data.get("error"):
+            raise RuntimeError(f"Gemini: {data['error']}")
+        out = _validate(data)
+        out["model"] = model
+        return out
+    raise GeminiQuota(last or "모든 모델 실패")
+
+
 def analyze(video: dict, transcript: str | None) -> dict:
     body = transcript[:30000] if transcript else "(자막 없음 — 제목과 설명만으로 판단)"
     prompt = (
