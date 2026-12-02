@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>역지표 연구소</title>
+  <meta name="description" content="유튜브 영상 속 시장 전망과 실제 시장 흐름을 비교해 보는 재미용 사이트">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🙃</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="wrap">
+      <p class="eyebrow">재미로 보는 시장 전망 트래커</p>
+      <h1>역지표 연구소 <span class="flip">🙃</span></h1>
+      <p class="lead">
+        <a href="https://www.youtube.com/@moneydo" target="_blank" rel="noopener">전인구경제연구소</a>
+        새 영상이 올라오면 AI가 시장 전망을 정리하고,<br class="pc">
+        다음날·3거래일·5거래일 뒤 실제 종가와 비교합니다.
+      </p>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section id="score" class="score" aria-label="채점 요약"></section>
+
+    <section id="latest" aria-label="최신 영상"></section>
+
+    <div class="toolbar">
+      <h2>지난 영상</h2>
+      <label class="toggle"><input type="checkbox" id="onlyPred" checked> 예측 있는 영상만</label>
+    </div>
+    <section id="list" class="list" aria-label="영상 목록"></section>
+  </main>
+
+  <footer class="wrap foot">
+    <p><strong>투자 조언이 아닙니다.</strong> 이 사이트는 재미용이며, 영상 요약은 AI가 자동 자막으로 만든 것이라 틀릴 수 있습니다.
+      정확한 내용은 원본 영상을 확인하세요. 채점은 영상 게시 직전 종가 대비 등락으로 단순 계산합니다.</p>
+    <p id="updated" class="muted"></p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
