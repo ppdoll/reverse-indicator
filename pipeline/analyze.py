@@ -6,8 +6,10 @@ import tempfile
 import urllib.request
 from pathlib import Path
 
-CHANNEL_ID = "UCznImSIaxZR7fdLCICLdgaQ"
-RSS_URL = f"https://www.youtube.com/feeds/videos.xml?channel_id={CHANNEL_ID}"
+# 전인구경제연구소 채널의 "주식" 재생목록만 추적한다(RSS 는 최근 15개만 준다)
+PLAYLIST_ID = "PLpezlh5x80cu8KTXJQ7CSqr8HwLs6cL9x"
+PLAYLIST_URL = f"https://www.youtube.com/playlist?list={PLAYLIST_ID}"
+RSS_URL = f"https://www.youtube.com/feeds/videos.xml?playlist_id={PLAYLIST_ID}"
 UA = {"User-Agent": "Mozilla/5.0"}
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -44,6 +46,14 @@ def unescape(s: str) -> str:
     return html.unescape(s).strip()
 
 
+class Blocked(Exception):
+    """유튜브가 이 IP 의 요청을 일시적으로 막았다. 이번 실행은 멈추고 다음에 다시 한다."""
+
+
+def has_cached_transcript(video_id: str) -> bool:
+    return (CACHE / f"{video_id}.txt").exists()
+
+
 def fetch_transcript(video_id: str) -> str | None:
     CACHE.mkdir(parents=True, exist_ok=True)
     path = CACHE / f"{video_id}.txt"
@@ -53,7 +63,10 @@ def fetch_transcript(video_id: str) -> str | None:
     try:
         tr = YouTubeTranscriptApi().fetch(video_id, languages=["ko", "en"])
     except Exception as e:  # 자막 없음, 차단 등
-        print(f"  자막 실패 {video_id}: {type(e).__name__}")
+        name = type(e).__name__
+        print(f"  자막 실패 {video_id}: {name}")
+        if name in ("IpBlocked", "RequestBlocked", "TooManyRequests", "YouTubeRequestFailed"):
+            raise Blocked(name) from e
         return None
     text = " ".join(s.text for s in tr)
     path.write_text(text, encoding="utf-8")

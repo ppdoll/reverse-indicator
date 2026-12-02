@@ -6,6 +6,7 @@ import json
 import os
 import subprocess
 import sys
+import time
 import traceback
 from datetime import datetime, timezone
 from pathlib import Path
@@ -17,7 +18,9 @@ import grade  # noqa: E402
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "public" / "data" / "predictions.json"
 LOCK = ROOT / ".cache" / "run.lock"
-MAX_ATTEMPTS = 3  # 자막·분석 실패 시 재시도 횟수(다음 실행 때)
+MAX_ATTEMPTS = 3  # 자막이 없을 때 재시도 횟수(다음 실행 때). 넘으면 제목·설명만으로 분석
+MAX_FETCH_PER_RUN = 3  # 한 번 실행에서 새로 받는 자막 수(몰아서 받으면 유튜브가 IP 를 막는다)
+FETCH_GAP_SEC = 8
 
 
 def load() -> dict:
@@ -39,15 +42,32 @@ def now_iso() -> str:
 def process_new(db: dict) -> int:
     known = {v["id"]: v for v in db["videos"]}
     changed = 0
+    fetched = 0
     for v in analyze.fetch_feed():
         cur = known.get(v["id"])
         if cur and (cur.get("status") == "ok" or cur.get("attempts", 0) >= MAX_ATTEMPTS):
             continue
+        entry = cur or {k: v[k] for k in ("id", "title", "publishedAt", "url", "thumbnail", )}
+        entry.setdefault("status", "pending")
+        if not cur:
+            db["videos"].append(entry)
+            known[v["id"]] = entry
+            changed += 1
+        needs_network = not analyze.has_cached_transcript(v["id"])
+        if needs_network and fetched >= MAX_FETCH_PER_RUN:
+            continue  # 몰아서 요청하면 차단되므로 다음 실행으로 미룬다
+        if needs_network:
+            if fetched:
+                time.sleep(FETCH_GAP_SEC)
+            fetched += 1
         print(f"분석: {v['publishedAt'][:16]} {v['title']}")
-        entry = cur or {k: v[k] for k in ("id", "title", "publishedAt", "url", "thumbnail")}
-        entry["attempts"] = entry.get("attempts", 0) + 1
         try:
             transcript = analyze.fetch_transcript(v["id"])
+        except analyze.Blocked:
+            print("유튜브 차단 응답 — 이번 실행은 여기서 멈춘다")
+            break
+        entry["attempts"] = entry.get("attempts", 0) + 1
+        try:
             entry["hasTranscript"] = transcript is not None
             if transcript is None and entry["attempts"] < MAX_ATTEMPTS:
                 # 업로드 직후엔 자동 자막이 아직 없을 수 있어 다음 실행 때 다시 본다
@@ -60,8 +80,6 @@ def process_new(db: dict) -> int:
             entry["status"] = "error"
             entry["error"] = f"{type(e).__name__}: {str(e)[:200]}"
             traceback.print_exc()
-        if not cur:
-            db["videos"].append(entry)
         changed += 1
     return changed
 
