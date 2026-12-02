@@ -4,41 +4,100 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>역지표 연구소</title>
-  <meta name="description" content="유튜브 영상 속 시장 전망과 실제 시장 흐름을 비교해 보는 재미용 사이트">
+  <meta name="description" content="유튜브 영상 속 시장 전망과 실제 시장 흐름을 비교해 보는 재미용 대시보드">
+  <meta name="color-scheme" content="dark">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🙃</text></svg>">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header class="hero">
-    <div class="wrap">
-      <p class="eyebrow">재미로 보는 시장 전망 트래커</p>
-      <h1>역지표 연구소 <span class="flip">🙃</span></h1>
-      <p class="lead">
-        <a href="https://www.youtube.com/@moneydo" target="_blank" rel="noopener">전인구경제연구소</a>
-        <a href="https://www.youtube.com/playlist?list=PLpezlh5x80cu8KTXJQ7CSqr8HwLs6cL9x" target="_blank" rel="noopener">「주식」 재생목록</a>에
-        새 영상이 올라오면 AI가 시장 전망을 정리하고,<br class="pc">
-        다음날·3거래일·5거래일 뒤 실제 종가와 비교합니다.
-      </p>
+  <div class="notice">⚠️ <strong>재미로 보는 AI 데이터 분석이며 투자 조언이 아닙니다.</strong> 모든 투자 판단의 책임은 본인에게 있습니다.</div>
+
+  <header class="top">
+    <div class="wrap top-in">
+      <div class="brand">
+        <div class="logo" aria-hidden="true">🙃</div>
+        <div>
+          <div class="brand-row">
+            <h1>역지표 연구소</h1>
+            <a class="pill" href="https://www.youtube.com/@moneydo" target="_blank" rel="noopener">@moneydo 전인구경제연구소</a>
+            <span id="updatedPill" class="pill live"><i></i>불러오는 중</span>
+          </div>
+          <p class="sub">
+            <a href="https://www.youtube.com/playlist?list=PLpezlh5x80cu8KTXJQ7CSqr8HwLs6cL9x" target="_blank" rel="noopener">「주식」 재생목록</a>
+            새 영상의 전망을 AI가 정리하고, 다음날·3거래일·5거래일 뒤 실제 종가와 비교합니다.
+          </p>
+        </div>
+      </div>
     </div>
   </header>
 
   <main class="wrap">
-    <section id="score" class="score" aria-label="채점 요약"></section>
+    <section class="summary-grid">
+      <div class="panel gauge-panel">
+        <div class="panel-head">
+          <h2>오늘의 역지표 계기판</h2>
+          <div class="seg" role="group" aria-label="계기판 기준">
+            <button type="button" id="modeLatest" class="on">최신 예측</button>
+            <button type="button" id="modeAvg">최근 5건 평균</button>
+          </div>
+        </div>
+        <div class="gauge">
+          <svg viewBox="0 0 260 150" role="img" aria-label="역지표 점수 계기판">
+            <defs>
+              <linearGradient id="gGrad" x1="0" x2="1" y1="0" y2="0">
+                <stop offset="0" stop-color="#3b82f6"/>
+                <stop offset=".5" stop-color="#6b7280"/>
+                <stop offset="1" stop-color="#f43f5e"/>
+              </linearGradient>
+            </defs>
+            <path d="M 26 130 A 104 104 0 0 1 234 130" fill="none" stroke="#1f2937" stroke-width="20" stroke-linecap="round"/>
+            <path d="M 26 130 A 104 104 0 0 1 234 130" fill="none" stroke="url(#gGrad)" stroke-width="20" stroke-linecap="round" opacity=".92"/>
+            <text x="16" y="149" fill="#60a5fa" font-size="10.5" font-weight="700">0 강력매도</text>
+            <text x="130" y="15" fill="#9ca3af" font-size="10.5" font-weight="600" text-anchor="middle">50 중립</text>
+            <text x="244" y="149" fill="#fb7185" font-size="10.5" font-weight="700" text-anchor="end">100 강력매수</text>
+            <g id="needle" class="needle">
+              <polygon points="126,130 134,130 130,36" fill="#f9fafb"/>
+              <circle cx="130" cy="130" r="9" fill="#f9fafb" stroke="#111827" stroke-width="3.5"/>
+            </g>
+          </svg>
+          <div class="gauge-num"><b id="gScore">–</b><span>점</span><small>/ 100</small></div>
+          <div id="gSignal" class="signal">–</div>
+        </div>
+        <div class="gauge-src">
+          <div class="row"><span id="gSrcLabel" class="accent">–</span><span class="muted">카드를 누르면 그 영상 기준</span></div>
+          <p id="gSrcTitle">–</p>
+          <p class="hint">유튜버가 오른다고 할수록 역지표는 매도, 내린다고 할수록 매수 쪽으로 기웁니다(확신도 반영).</p>
+        </div>
+      </div>
 
-    <section id="latest" aria-label="최신 영상"></section>
+      <div class="right-col">
+        <div id="kpis" class="kpis"></div>
+        <div class="panel chart-panel">
+          <div class="panel-head">
+            <div>
+              <h2>구간별 역지표 적중률</h2>
+              <p class="muted small">막대: 예측이 빗나간 비율 · 아래 숫자: 예측대로 따라 샀다면 평균 수익률</p>
+            </div>
+          </div>
+          <div id="chart" class="chart"></div>
+        </div>
+      </div>
+    </section>
 
     <div class="toolbar">
-      <h2>지난 영상</h2>
+      <div>
+        <h2>영상별 유튜버 예측 vs 실결과</h2>
+        <p class="muted small">각 예측을 영상 게시 직전 종가와 비교해 채점합니다.</p>
+      </div>
       <label class="toggle"><input type="checkbox" id="onlyPred" checked> 예측 있는 영상만</label>
     </div>
     <section id="list" class="list" aria-label="영상 목록"></section>
   </main>
 
   <footer class="wrap foot">
-    <p><strong>투자 조언이 아닙니다.</strong> 이 사이트는 재미용이며, 영상 요약은 AI가 자동 자막으로 만든 것이라 틀릴 수 있습니다.
-      정확한 내용은 원본 영상을 확인하세요. 채점은 영상 게시 직전 종가 대비 등락으로 단순 계산합니다.</p>
+    <p>이 사이트는 재미용 AI 데이터 분석 프로젝트이며, 투자 조언이나 특정인을 비방하려는 목적이 아닙니다.
+      영상 요약은 AI가 자동 자막으로 만든 것이라 틀릴 수 있으니 정확한 내용은 원본 영상을 확인하세요.</p>
     <p id="updated" class="muted"></p>
   </footer>
 
