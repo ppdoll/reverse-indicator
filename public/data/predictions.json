@@ -135,7 +135,47 @@
    "thumbnail": "https://i.ytimg.com/vi/BgTV0Hy4y7o/hqdefault.jpg",
    "attempts": 0,
    "hasTranscript": false,
-   "status": "pending"
+   "status": "ok",
+   "analysis": {
+    "summary": "정부의 증시안정펀드 긴급 가동과 자사주 매수 한도 완화는 검은 월요일의 단기 충격을 줄이는 데는 긍정적이나, 10조 원대 규모는 4,000조 원에 달하는 코스피 시가총액과 외국인 매도세에 비해 크게 부족합니다. 미국 AI 업황 둔화 등 거시적 하락 압력을 증안펀드만으로 되돌리기는 어려우므로, 최소 40조 원 이상의 증액과 대기업의 대규모 자사주 매입이 뒷받침되어야 실질적인 방어가 가능합니다.",
+    "oneLiner": "증안펀드로 단기 충격은 줄겠으나 거시 하락세 반전은 역부족",
+    "mood": "bearish",
+    "predictions": [
+     {
+      "target": "코스피",
+      "symbol": "^KS11",
+      "direction": "down",
+      "confidence": 3,
+      "reason": "10조 원대 증안펀드로는 최근 3개월간 60조 원에 달한 외국인 순매도와 거시적 하락 흐름을 막기 어렵고 이탈 자금의 복귀도 제한적이기 때문입니다.",
+      "base": {
+       "date": "2026-11-20",
+       "close": 4869.96
+      },
+      "grades": {
+       "d1": {
+        "date": "2026-11-23",
+        "close": 4708.54,
+        "changePct": -3.31,
+        "hit": true
+       },
+       "d3": {
+        "date": "2026-11-25",
+        "close": 4697.51,
+        "changePct": -3.54,
+        "hit": true
+       },
+       "d5": {
+        "date": "2026-11-27",
+        "close": 4915.68,
+        "changePct": 0.94,
+        "hit": false
+       }
+      }
+     }
+    ]
+   },
+   "analyzer": "gemini-app",
+   "analyzedAt": "2026-12-02T07:33:29+00:00"
   },
   {
    "id": "he-PbOpm-b8",
@@ -145,7 +185,109 @@
    "thumbnail": "https://i.ytimg.com/vi/he-PbOpm-b8/hqdefault.jpg",
    "attempts": 0,
    "hasTranscript": false,
-   "status": "pending"
+   "status": "ok",
+   "analysis": {
+    "summary": "트럼프의 해외 데이터센터 과세 예고와 SEC의 엔비디아 순환 금융 조사로 AI 반도체 기업들의 중국 우회 매출 및 성장 동력이 흔들리고 있다. AI 산업은 소비자 수요가 아닌 공급자 주도의 과잉 투자와 순환 금융에 의존해 왔으며, 최근 토큰 가격 급락과 사용량 정체로 거품 붕괴 조짐이 나타나고 있다. 이에 따라 코스피와 반도체·기술주의 하락세가 이어질 수 있으므로 낮은 PER이나 단기 기술적 반등만 보고 섣불리 매수하는 것을 경계해야 한다.",
+    "oneLiner": "AI 거품 붕괴와 규제로 기술주·코스피 추가 하락 경계",
+    "mood": "bearish",
+    "predictions": [
+     {
+      "target": "엔비디아",
+      "symbol": "NVDA",
+      "direction": "down",
+      "confidence": 4,
+      "reason": "해외 데이터센터 규제에 따른 중국 우회 매출 타격과 SEC의 순환 금융 조사로 성장성 둔화 및 추가 하락 위험이 크다고 봄.",
+      "base": {
+       "date": "2026-11-20",
+       "close": 125.53
+      },
+      "grades": {
+       "d1": {
+        "date": "2026-11-23",
+        "close": 165.05,
+        "changePct": 31.48,
+        "hit": false
+       },
+       "d3": {
+        "date": "2026-11-25",
+        "close": 149.3,
+        "changePct": 18.94,
+        "hit": false
+       },
+       "d5": {
+        "date": "2026-11-30",
+        "close": 152.55,
+        "changePct": 21.52,
+        "hit": false
+       }
+      }
+     },
+     {
+      "target": "코스피",
+      "symbol": "^KS11",
+      "direction": "down",
+      "confidence": 4,
+      "reason": "미국 반도체주 급락과 국내 대형주의 중국 우회 매출 악재로 월요일 하락 및 추가 조정 가능성을 경고함.",
+      "base": {
+       "date": "2026-11-20",
+       "close": 4869.96
+      },
+      "grades": {
+       "d1": {
+        "date": "2026-11-23",
+        "close": 4708.54,
+        "changePct": -3.31,
+        "hit": true
+       },
+       "d3": {
+        "date": "2026-11-25",
+        "close": 4697.51,
+        "changePct": -3.54,
+        "hit": true
+       },
+       "d5": {
+        "date": "2026-11-27",
+        "close": 4915.68,
+        "changePct": 0.94,
+        "hit": false
+       }
+      }
+     },
+     {
+      "target": "SK하이닉스",
+      "symbol": "000660.KS",
+      "direction": "down",
+      "confidence": 3,
+      "reason": "중국 우회 매출 타격과 데이터센터 반사이익 약화가 우려되며, 사이클 산업 특성상 낮은 예상 PER만 보고 매수하면 안 된다고 지적함.",
+      "base": {
+       "date": "2026-11-20",
+       "close": 1113000.0
+      },
+      "grades": {
+       "d1": {
+        "date": "2026-11-23",
+        "close": 1085000.0,
+        "changePct": -2.52,
+        "hit": true
+       },
+       "d3": {
+        "date": "2026-11-25",
+        "close": 1030000.0,
+        "changePct": -7.46,
+        "hit": true
+       },
+       "d5": {
+        "date": "2026-11-27",
+        "close": 1110000.0,
+        "changePct": -0.27,
+        "hit": true
+       }
+      }
+     }
+    ]
+   },
+   "analyzer": "gemini-app",
+   "analyzedAt": "2026-12-02T07:33:29+00:00"
   },
   {
    "id": "waz9eTAJIxU",
@@ -250,20 +392,20 @@
  ],
  "stats": {
   "d1": {
-   "graded": 3,
-   "hits": 3,
-   "misses": 0
+   "graded": 7,
+   "hits": 6,
+   "misses": 1
   },
   "d3": {
-   "graded": 3,
-   "hits": 3,
-   "misses": 0
+   "graded": 7,
+   "hits": 6,
+   "misses": 1
   },
   "d5": {
-   "graded": 0,
-   "hits": 0,
-   "misses": 0
+   "graded": 4,
+   "hits": 1,
+   "misses": 3
   }
  },
- "updatedAt": "2026-12-02T07:29:55+00:00"
+ "updatedAt": "2026-12-02T07:33:31+00:00"
 }

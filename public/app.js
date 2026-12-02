@@ -179,7 +179,7 @@ function cardHtml(v, isNewest) {
       <div class="info">
         <div>
           <h3><a href="${esc(v.url)}" target="_blank" rel="noopener">${esc(v.title)}</a></h3>
-          <div class="meta">${fmtDate(v.publishedAt)}</div>
+          <div class="meta">${fmtDate(v.publishedAt)}${v.analyzer === "gemini-app" ? " · Gemini 분석" : v.status === "ok" ? " · Claude 분석" : ""}</div>
         </div>
         ${body}
       </div>
