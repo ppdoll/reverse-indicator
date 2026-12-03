@@ -297,7 +297,109 @@
    "thumbnail": "https://i.ytimg.com/vi/waz9eTAJIxU/hqdefault.jpg",
    "attempts": 0,
    "hasTranscript": false,
-   "status": "pending"
+   "status": "ok",
+   "analysis": {
+    "summary": "외국인과 기관의 동반 순매도가 삼성전자와 SK하이닉스에 집중되면서 정책적 지지선이던 코스피 5000선이 붕괴되었습니다. 화자는 엔비디아와 네오클라우드 간의 순환 금융 축소, IMF의 추가 조정 경고, 미국의 대중국 반도체 수출 통제 강화 등 악재가 동시다발적으로 터지며 AI 시장의 선순환이 역순환으로 바뀔 위험을 지적합니다. 이에 따라 시장 전반의 유동성 위축과 추가 하락 가능성에 대비해 투자자들이 신중하게 대응해야 한다고 강조합니다.",
+    "oneLiner": "AI 순환금융 역풍과 코스피 5000 붕괴로 추가 조정 우려가 큽니다.",
+    "mood": "bearish",
+    "predictions": [
+     {
+      "target": "엔비디아",
+      "symbol": "NVDA",
+      "direction": "down",
+      "confidence": 4,
+      "reason": "순환 금융 자본 공급 축소로 GPU 가격 상승 동력이 약화되고 역순환 쇼크가 발생할 수 있다고 우려함.",
+      "base": {
+       "date": "2026-11-19",
+       "close": 145.98
+      },
+      "grades": {
+       "d1": {
+        "date": "2026-11-20",
+        "close": 125.53,
+        "changePct": -14.01,
+        "hit": true
+       },
+       "d3": {
+        "date": "2026-11-24",
+        "close": 155.38,
+        "changePct": 6.44,
+        "hit": false
+       },
+       "d5": {
+        "date": "2026-11-27",
+        "close": 150.49,
+        "changePct": 3.09,
+        "hit": false
+       }
+      }
+     },
+     {
+      "target": "코스피",
+      "symbol": "^KS11",
+      "direction": "down",
+      "confidence": 3,
+      "reason": "외국인·기관의 동반 매도와 5000선 붕괴로 투자자 패닉 및 추가 조정 가능성이 커졌다고 진단함.",
+      "base": {
+       "date": "2026-11-20",
+       "close": 4869.96
+      },
+      "grades": {
+       "d1": {
+        "date": "2026-11-23",
+        "close": 4708.54,
+        "changePct": -3.31,
+        "hit": true
+       },
+       "d3": {
+        "date": "2026-11-25",
+        "close": 4697.51,
+        "changePct": -3.54,
+        "hit": true
+       },
+       "d5": {
+        "date": "2026-11-27",
+        "close": 4915.68,
+        "changePct": 0.94,
+        "hit": false
+       }
+      }
+     },
+     {
+      "target": "삼성전자",
+      "symbol": "005930.KS",
+      "direction": "down",
+      "confidence": 3,
+      "reason": "미국의 대중국 수출 통제 강화에 따른 출하 중단과 D램 현물 가격 하락이 악재로 작용한다고 지적함.",
+      "base": {
+       "date": "2026-11-20",
+       "close": 183100.0
+      },
+      "grades": {
+       "d1": {
+        "date": "2026-11-23",
+        "close": 177500.0,
+        "changePct": -3.06,
+        "hit": true
+       },
+       "d3": {
+        "date": "2026-11-25",
+        "close": 170700.0,
+        "changePct": -6.77,
+        "hit": true
+       },
+       "d5": {
+        "date": "2026-11-27",
+        "close": 179100.0,
+        "changePct": -2.18,
+        "hit": true
+       }
+      }
+     }
+    ]
+   },
+   "analyzer": "gemini-app",
+   "analyzedAt": "2026-12-03T03:12:31+00:00"
   },
   {
    "id": "ssuDsuSzuo4",
@@ -307,7 +409,15 @@
    "thumbnail": "https://i.ytimg.com/vi/ssuDsuSzuo4/hqdefault.jpg",
    "attempts": 0,
    "hasTranscript": false,
-   "status": "pending"
+   "status": "ok",
+   "analysis": {
+    "summary": "이 영상은 증시 전망이 아니라 수능에서 AI 스마트 글래스와 초소형 카메라를 이용한 부정행위 문제 및 대응 실태를 다루고 있습니다. 화자는 한국방송통신전파진흥원이 2026년 5월 부정 사례 적발 이후 블루투스·와이파이 전파 탐지 기기를 이미 개발 중이었음을 근거로, 관계 부처가 조기에 패스트트랙으로 지원했다면 수능 전 대비가 가능했을 것이라는 아쉬움을 전합니다. 아울러 수험생들에게는 외부 논란에 흔들리지 말고 시험 자체에 집중할 것을 당부합니다.",
+    "oneLiner": "수능 AI 부정행위 대응 이슈로 별도 시장 전망 없음",
+    "mood": "neutral",
+    "predictions": []
+   },
+   "analyzer": "gemini-app",
+   "analyzedAt": "2026-12-03T03:12:31+00:00"
   },
   {
    "id": "9MXwHlep8wQ",
@@ -317,7 +427,78 @@
    "thumbnail": "https://i.ytimg.com/vi/9MXwHlep8wQ/hqdefault.jpg",
    "attempts": 0,
    "hasTranscript": false,
-   "status": "pending"
+   "status": "ok",
+   "analysis": {
+    "summary": "외국인의 대량 매도와 더불어 젠슨 황 사임 이후 처음 치르는 엔비디아 실적 발표 및 엔스로픽 상장이라는 두 가지 대형 변수가 시장에 부담을 주고 있습니다. 엔비디아의 순환 금융 축소 가능성에 따른 성장 둔화 우려와 대형 IPO 이후의 통상적인 주가 조정 흐름이 AI 및 반도체 업종 전반의 불확실성을 키우고 있습니다. 국내 증시 역시 개인과 기관의 수급이 약화되고 대형 반도체주의 본격적인 자사주 매입도 내년으로 미뤄질 가능성이 커 당분간 힘을 모으는 조정 구간이 이어질 것으로 전망했습니다.",
+    "oneLiner": "엔비디아·엔스로픽 변수와 수급 악화로 당분간 조정 불가피",
+    "mood": "bearish",
+    "predictions": [
+     {
+      "target": "코스피",
+      "symbol": "^KS11",
+      "direction": "down",
+      "confidence": 3,
+      "reason": "외국인의 대량 매도를 받아낼 개인·기관 수급이 부족하고 삼성전자·SK하이닉스의 본격적인 자사주 매입도 지연되어 당분간 약세 흐름이 불가피하다고 판단했습니다.",
+      "base": {
+       "date": "2026-11-13",
+       "close": 5290.53
+      },
+      "grades": {
+       "d1": {
+        "date": "2026-11-16",
+        "close": 5100.5,
+        "changePct": -3.59,
+        "hit": true
+       },
+       "d3": {
+        "date": "2026-11-18",
+        "close": 5067.44,
+        "changePct": -4.22,
+        "hit": true
+       },
+       "d5": {
+        "date": "2026-11-20",
+        "close": 4869.96,
+        "changePct": -7.95,
+        "hit": true
+       }
+      }
+     },
+     {
+      "target": "엔비디아",
+      "symbol": "NVDA",
+      "direction": "down",
+      "confidence": 3,
+      "reason": "젠슨 황 부재 속에 CFO 겸임 체제에서 AI 순환 금융을 축소할 경우 신규 매출 성장 가속도가 둔화되며 시장이 부정적으로 반응할 수 있다고 보았습니다.",
+      "base": {
+       "date": "2026-11-13",
+       "close": 162.85
+      },
+      "grades": {
+       "d1": {
+        "date": "2026-11-16",
+        "close": 156.14,
+        "changePct": -4.12,
+        "hit": true
+       },
+       "d3": {
+        "date": "2026-11-18",
+        "close": 150.96,
+        "changePct": -7.3,
+        "hit": true
+       },
+       "d5": {
+        "date": "2026-11-20",
+        "close": 125.53,
+        "changePct": -22.92,
+        "hit": true
+       }
+      }
+     }
+    ]
+   },
+   "analyzer": "gemini-app",
+   "analyzedAt": "2026-12-03T03:12:31+00:00"
   },
   {
    "id": "otI40DgSV8A",
@@ -327,7 +508,47 @@
    "thumbnail": "https://i.ytimg.com/vi/otI40DgSV8A/hqdefault.jpg",
    "attempts": 0,
    "hasTranscript": false,
-   "status": "pending"
+   "status": "ok",
+   "analysis": {
+    "summary": "비트코인 급락의 원인으로 미 10년물 금리 상승과 기술주 동반 약세, 트럼프 진영의 친코인 정책 후퇴 가능성, 스트래티지의 MSCI 지수 퇴출에 따른 수급 부담, 바이낸스 해킹 불안을 꼽았다. 단기 악재와 별개로 정치적 조사 리스크가 본격화되면 하락세가 길어질 수 있다고 진단했다. 이에 따라 성급한 반등 매수보다는 관망하면서 월가 ETF 자금이나 외국인 연속 매수세를 확인한 뒤 보수적으로 진입할 것을 권했다.",
+    "oneLiner": "복합 악재로 하락 장기화 우려, 수급 확인 전까지 관망 권고",
+    "mood": "bearish",
+    "predictions": [
+     {
+      "target": "스트래티지",
+      "symbol": "MSTR",
+      "direction": "down",
+      "confidence": 4,
+      "reason": "11월 30일 MSCI 지수 퇴출로 인해 지수 추종 ETF의 자동 매도 물량이 출회될 것이라고 지적했다.",
+      "base": {
+       "date": "2026-11-13",
+       "close": 111.62
+      },
+      "grades": {
+       "d1": {
+        "date": "2026-11-16",
+        "close": 103.03,
+        "changePct": -7.7,
+        "hit": true
+       },
+       "d3": {
+        "date": "2026-11-18",
+        "close": 90.32,
+        "changePct": -19.08,
+        "hit": true
+       },
+       "d5": {
+        "date": "2026-11-20",
+        "close": 77.8,
+        "changePct": -30.3,
+        "hit": true
+       }
+      }
+     }
+    ]
+   },
+   "analyzer": "gemini-app",
+   "analyzedAt": "2026-12-03T03:12:31+00:00"
   },
   {
    "id": "E3nD-GK71qU",
@@ -337,7 +558,47 @@
    "thumbnail": "https://i.ytimg.com/vi/E3nD-GK71qU/hqdefault.jpg",
    "attempts": 0,
    "hasTranscript": false,
-   "status": "pending"
+   "status": "ok",
+   "analysis": {
+    "summary": "엔비디아 이사회가 젠슨 황 CEO 해임을 검토하고 사내 임원 관련 추가 스캔들까지 불거지면서 리더십 리스크가 커져 주가가 급락하고 있습니다. 유임과 교체 어느 쪽을 택해도 단기적으로는 악재이며, 동남아 수출 규제 확대 가능성까지 겹쳐 단기 부담이 큽니다. 특히 엔비디아와 순환 금융으로 연결된 AI 생태계 전반이 연쇄적으로 타격을 받을 수 있는 심각한 국면이라고 진단합니다.",
+    "oneLiner": "젠슨 황 리스크로 엔비디아와 AI 생태계 단기 하방 압력 확대.",
+    "mood": "bearish",
+    "predictions": [
+     {
+      "target": "엔비디아",
+      "symbol": "NVDA",
+      "direction": "down",
+      "confidence": 4,
+      "reason": "CEO 해임 논의와 추가 스캔들로 인한 리더십 붕괴 우려, 동남아 수출 규제 확대 가능성, 순환 금융 구조의 역풍이 단기 주가에 악재로 작용할 것으로 보기 때문입니다.",
+      "base": {
+       "date": "2026-11-11",
+       "close": 173.73
+      },
+      "grades": {
+       "d1": {
+        "date": "2026-11-12",
+        "close": 166.19,
+        "changePct": -4.34,
+        "hit": true
+       },
+       "d3": {
+        "date": "2026-11-16",
+        "close": 156.14,
+        "changePct": -10.12,
+        "hit": true
+       },
+       "d5": {
+        "date": "2026-11-18",
+        "close": 150.96,
+        "changePct": -13.11,
+        "hit": true
+       }
+      }
+     }
+    ]
+   },
+   "analyzer": "gemini-app",
+   "analyzedAt": "2026-12-03T03:12:31+00:00"
   },
   {
    "id": "N3yrf27fwRw",
@@ -392,20 +653,20 @@
  ],
  "stats": {
   "d1": {
-   "graded": 7,
-   "hits": 6,
+   "graded": 14,
+   "hits": 13,
    "misses": 1
   },
   "d3": {
-   "graded": 7,
-   "hits": 6,
-   "misses": 1
+   "graded": 14,
+   "hits": 12,
+   "misses": 2
   },
   "d5": {
-   "graded": 4,
-   "hits": 1,
-   "misses": 3
+   "graded": 11,
+   "hits": 6,
+   "misses": 5
   }
  },
- "updatedAt": "2026-12-02T07:33:31+00:00"
+ "updatedAt": "2026-12-03T03:12:32+00:00"
 }
