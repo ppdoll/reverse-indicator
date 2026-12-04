@@ -1,6 +1,42 @@
 {
  "videos": [
   {
+   "id": "qgrbRp3fAHE",
+   "title": "무너지는 비트코인, 양자내성암호로 바꿔라 경고",
+   "publishedAt": "2026-12-03T11:02:03+00:00",
+   "url": "https://www.youtube.com/watch?v=qgrbRp3fAHE",
+   "thumbnail": "https://i.ytimg.com/vi/qgrbRp3fAHE/hqdefault.jpg",
+   "status": "ok",
+   "analysis": {
+    "summary": "비트코인이 52,000달러 선까지 급락한 배경으로 양자컴퓨터 해킹 우려에 따른 양자내성암호 전환 촉구와 중동 갈등 장기화 및 고용 호조로 인한 연준의 추가 금리 인상 전망이 꼽힌다. 여기에 엔비디아 젠슨 황 CEO의 청문회 및 중국 유출 논란까지 겹치며 위험자산 전반의 투자 심리가 위축된 상황이다. 다만 하락이 지속된 뒤에는 반등 기회도 찾아오므로 지나친 비관론에 빠지기보다 좋은 매수 시기를 기다릴 필요가 있다고 조언한다.",
+    "oneLiner": "금리 인상·양자 보안·AI 악재 겹치며 투자 심리 위축",
+    "mood": "bearish",
+    "predictions": [
+     {
+      "target": "엔비디아",
+      "symbol": "NVDA",
+      "direction": "down",
+      "confidence": 3,
+      "reason": "젠슨 황 CEO의 청문회 대응 부진과 중국 칩 유출 인지 의혹, 사임 우려 등이 AI 섹터에 부정적 요인으로 작용하고 있다고 언급했다.",
+      "base": {
+       "date": "2026-12-02",
+       "close": 151.72
+      },
+      "grades": {
+       "d1": {
+        "date": "2026-12-03",
+        "close": 150.57,
+        "changePct": -0.76,
+        "hit": true
+       }
+      }
+     }
+    ]
+   },
+   "analyzer": "gemini-app",
+   "analyzedAt": "2026-12-04T03:04:42+00:00"
+  },
+  {
    "id": "Y5QT5HjzQV8",
    "title": "워런버핏 별세, 그의 가치투자 진짜 의미를 알려드립니다",
    "publishedAt": "2026-12-02T03:36:37+00:00",
@@ -618,7 +654,15 @@
    "thumbnail": "https://i.ytimg.com/vi/mTym-LZTtNQ/hqdefault.jpg",
    "attempts": 0,
    "hasTranscript": false,
-   "status": "pending"
+   "status": "ok",
+   "analysis": {
+    "summary": "미국 중간선거에서 민주당이 약진하면서 전력난·소음·전기료 급등 문제로 인한 AI 데이터 센터 규제 리스크가 부각되었고, 이로 인해 미국과 한국의 주요 반도체·칩 기업 주가가 큰 폭으로 하락했습니다. 화자는 규제가 데이터 센터 건설 자체를 전면 중단시키기보다는 전력망·발전 비용 자체 부담이나 냉각 기술 개선 조건을 요구하는 방향으로 진행될 것으로 전망합니다. 이에 따라 시장의 자금 흐름이 기존 칩 기업에서 벗어나 신재생 발전, 전력기기, 액침 냉각 기술이나 한국 내 데이터 센터 관련주 등으로 이동할 가능성을 제시하며 월요일 증시 반등을 기대하고 있습니다.",
+    "oneLiner": "AI 데이터 센터 규제로 전력·냉각·국내 관련주로 자금 이동 전망",
+    "mood": "neutral",
+    "predictions": []
+   },
+   "analyzer": "gemini-app",
+   "analyzedAt": "2026-12-04T03:04:42+00:00"
   },
   {
    "id": "GoYlxSn29qk",
@@ -653,8 +697,8 @@
  ],
  "stats": {
   "d1": {
-   "graded": 14,
-   "hits": 13,
+   "graded": 15,
+   "hits": 14,
    "misses": 1
   },
   "d3": {
@@ -668,5 +712,5 @@
    "misses": 5
   }
  },
- "updatedAt": "2026-12-03T03:12:32+00:00"
+ "updatedAt": "2026-12-04T03:04:43+00:00"
 }
