@@ -88,6 +88,12 @@
         "close": 5348.86,
         "changePct": 8.81,
         "hit": true
+       },
+       "d5": {
+        "date": "2026-12-04",
+        "close": 5241.55,
+        "changePct": 6.63,
+        "hit": true
        }
       }
      },
@@ -113,6 +119,12 @@
         "close": 1291000.0,
         "changePct": 16.31,
         "hit": true
+       },
+       "d5": {
+        "date": "2026-12-04",
+        "close": 1253000.0,
+        "changePct": 12.88,
+        "hit": true
        }
       }
      },
@@ -137,6 +149,12 @@
         "date": "2026-12-02",
         "close": 195500.0,
         "changePct": 9.16,
+        "hit": true
+       },
+       "d5": {
+        "date": "2026-12-04",
+        "close": 188800.0,
+        "changePct": 5.42,
         "hit": true
        }
       }
@@ -644,7 +662,15 @@
    "thumbnail": "https://i.ytimg.com/vi/N3yrf27fwRw/hqdefault.jpg",
    "attempts": 0,
    "hasTranscript": false,
-   "status": "pending"
+   "status": "ok",
+   "analysis": {
+    "summary": "화자는 젠슨 황의 불륜 인정이 단순 개인 스캔들이 아니라 중국 스파이 연루 및 GPU 우회 수출 의혹과 선을 긋기 위한 대응일 수 있다고 분석합니다. 1년 전 알려진 사안이 선거 직후이자 엔비디아 실적 발표 직전에 재점화된 배경, 젠슨 황의 사전 인지 여부에 따른 법적 리스크, 실리콘밸리 내 높은 중국계 인재 비중을 고려한 파급력을 세 가지 핵심 의문점으로 짚습니다. 다만 복합 변수가 얽혀 있어 사태의 전개나 주가 향방을 단정하기는 어렵다는 입장을 밝힙니다.",
+    "oneLiner": "엔비디아 의혹의 파급력은 크나 주가 향방은 예단하기 어려움",
+    "mood": "neutral",
+    "predictions": []
+   },
+   "analyzer": "gemini-app",
+   "analyzedAt": "2026-12-05T03:10:24+00:00"
   },
   {
    "id": "mTym-LZTtNQ",
@@ -672,7 +698,109 @@
    "thumbnail": "https://i.ytimg.com/vi/GoYlxSn29qk/hqdefault.jpg",
    "attempts": 0,
    "hasTranscript": false,
-   "status": "pending"
+   "status": "ok",
+   "analysis": {
+    "summary": "미국 선거 이후 반 AI 성향의 민주당 의원들이 데이터 센터 승인 중단 및 세금 부과 등 규제 움직임을 보이면서, AI 인프라 투자 지연과 실적 둔화 우려로 증시가 급락했다. 화자는 이러한 AI 규제 우려가 일회성이 아닌 지속적 리스크로 작용해 코스피 5,000선도 위협받을 수 있다고 보며, AI 주식 비중을 줄이고 비AI(K-뷰티 등) 및 채권으로 분산 투자할 것을 권고했다. 다만 장기적으로는 미국 내 규제 강화가 한국 AI 데이터 센터 산업에 반사 이익을 줄 가능성도 함께 언급했다.",
+    "oneLiner": "미 AI 규제 본격화로 증시 하락 압력, 비AI·채권 분산 필요",
+    "mood": "bearish",
+    "predictions": [
+     {
+      "target": "코스피",
+      "symbol": "^KS11",
+      "direction": "down",
+      "confidence": 4,
+      "reason": "전일 5.2% 하락한 데 이어 미국 증시 6% 급락과 지속적인 AI 규제 우려가 반영되며 5,000선마저 위협받을 수 있다고 보았다.",
+      "base": {
+       "date": "2026-11-05",
+       "close": 5383.8
+      },
+      "grades": {
+       "d1": {
+        "date": "2026-11-06",
+        "close": 5059.69,
+        "changePct": -6.02,
+        "hit": true
+       },
+       "d3": {
+        "date": "2026-11-10",
+        "close": 5239.13,
+        "changePct": -2.69,
+        "hit": true
+       },
+       "d5": {
+        "date": "2026-11-12",
+        "close": 5342.73,
+        "changePct": -0.76,
+        "hit": true
+       }
+      }
+     },
+     {
+      "target": "엔비디아",
+      "symbol": "NVDA",
+      "direction": "down",
+      "confidence": 3,
+      "reason": "미국의 AI 데이터 센터 건설이 지연될 경우 칩 공급 일정이 늘어져 연간 매출과 주가에 직접적인 타격이 발생할 수 있다고 분석했다.",
+      "base": {
+       "date": "2026-11-04",
+       "close": 200.13
+      },
+      "grades": {
+       "d1": {
+        "date": "2026-11-05",
+        "close": 181.6,
+        "changePct": -9.26,
+        "hit": true
+       },
+       "d3": {
+        "date": "2026-11-09",
+        "close": 178.67,
+        "changePct": -10.72,
+        "hit": true
+       },
+       "d5": {
+        "date": "2026-11-11",
+        "close": 173.73,
+        "changePct": -13.19,
+        "hit": true
+       }
+      }
+     },
+     {
+      "target": "마이크론",
+      "symbol": "MU",
+      "direction": "down",
+      "confidence": 3,
+      "reason": "데이터 센터 투자 지연으로 HBM 등 메모리 부품 공급 기간이 길어지면 연간 실적 둔화와 주가 하락 압력을 직접 받게 된다고 설명했다.",
+      "base": {
+       "date": "2026-11-04",
+       "close": 795.23
+      },
+      "grades": {
+       "d1": {
+        "date": "2026-11-05",
+        "close": 656.39,
+        "changePct": -17.46,
+        "hit": true
+       },
+       "d3": {
+        "date": "2026-11-09",
+        "close": 733.15,
+        "changePct": -7.81,
+        "hit": true
+       },
+       "d5": {
+        "date": "2026-11-11",
+        "close": 811.3,
+        "changePct": 2.02,
+        "hit": false
+       }
+      }
+     }
+    ]
+   },
+   "analyzer": "gemini-app",
+   "analyzedAt": "2026-12-05T03:10:24+00:00"
   },
   {
    "id": "At99FKgj9rM",
@@ -682,7 +810,109 @@
    "thumbnail": "https://i.ytimg.com/vi/At99FKgj9rM/hqdefault.jpg",
    "attempts": 0,
    "hasTranscript": false,
-   "status": "pending"
+   "status": "ok",
+   "analysis": {
+    "summary": "미국 중간선거에서 민주당이 상·하원을 모두 장악하는 블루웨이브가 발생했지만, 화자는 지수 전반의 등락을 단정하기보다 정책 변화에 따른 업종별 차별화에 주목해야 한다고 본다. 전쟁 지속력 약화로 유가와 채권 금리가 하락하면서 바이오·금융·빅테크와 태양광 등 친환경 에너지가 수혜를 볼 수 있는 반면, 원자력과 방산은 부담을 받을 수 있다고 분석한다. 또한 향후 부채한도 협상 난항과 데이터센터 규제 이슈가 증시에 간헐적인 변동성을 줄 수 있다고 전망한다.",
+    "oneLiner": "블루웨이브 속 지수는 중립, 정책 수혜 업종 차별화 전망",
+    "mood": "neutral",
+    "predictions": [
+     {
+      "target": "퍼스트 솔라",
+      "symbol": "FSLR",
+      "direction": "up",
+      "confidence": 2,
+      "reason": "민주당의 친환경·신재생 에너지 정책에 따른 태양광 수혜주로 주목할 필요가 있다고 언급했다.",
+      "base": {
+       "date": "2026-11-04",
+       "close": 194.51
+      },
+      "grades": {
+       "d1": {
+        "date": "2026-11-05",
+        "close": 195.76,
+        "changePct": 0.64,
+        "hit": true
+       },
+       "d3": {
+        "date": "2026-11-09",
+        "close": 191.61,
+        "changePct": -1.49,
+        "hit": false
+       },
+       "d5": {
+        "date": "2026-11-11",
+        "close": 178.11,
+        "changePct": -8.43,
+        "hit": false
+       }
+      }
+     },
+     {
+      "target": "캐나디안 솔라",
+      "symbol": "CSIQ",
+      "direction": "up",
+      "confidence": 2,
+      "reason": "선거 직후 상승한 태양광 대표 종목 중 하나로 꼽으며 민주당 친환경 정책의 수혜 업종으로 제시했다.",
+      "base": {
+       "date": "2026-11-04",
+       "close": 10.78
+      },
+      "grades": {
+       "d1": {
+        "date": "2026-11-05",
+        "close": 10.31,
+        "changePct": -4.36,
+        "hit": false
+       },
+       "d3": {
+        "date": "2026-11-09",
+        "close": 10.82,
+        "changePct": 0.37,
+        "hit": true
+       },
+       "d5": {
+        "date": "2026-11-11",
+        "close": 10.17,
+        "changePct": -5.66,
+        "hit": false
+       }
+      }
+     },
+     {
+      "target": "다초 뉴 에너지",
+      "symbol": "DQ",
+      "direction": "up",
+      "confidence": 2,
+      "reason": "태양광 업종 강세 사례로 언급하며 민주당 정책에 따른 신재생 에너지 관련주 주목 필요성을 강조했다.",
+      "base": {
+       "date": "2026-11-04",
+       "close": 12.02
+      },
+      "grades": {
+       "d1": {
+        "date": "2026-11-05",
+        "close": 11.88,
+        "changePct": -1.16,
+        "hit": false
+       },
+       "d3": {
+        "date": "2026-11-09",
+        "close": 12.24,
+        "changePct": 1.83,
+        "hit": true
+       },
+       "d5": {
+        "date": "2026-11-11",
+        "close": 11.66,
+        "changePct": -3.0,
+        "hit": false
+       }
+      }
+     }
+    ]
+   },
+   "analyzer": "gemini-app",
+   "analyzedAt": "2026-12-05T03:10:24+00:00"
   },
   {
    "id": "4uDM5vrNKSA",
@@ -697,20 +927,20 @@
  ],
  "stats": {
   "d1": {
-   "graded": 15,
-   "hits": 14,
-   "misses": 1
+   "graded": 21,
+   "hits": 18,
+   "misses": 3
   },
   "d3": {
-   "graded": 14,
-   "hits": 12,
-   "misses": 2
+   "graded": 20,
+   "hits": 17,
+   "misses": 3
   },
   "d5": {
-   "graded": 11,
-   "hits": 6,
-   "misses": 5
+   "graded": 20,
+   "hits": 11,
+   "misses": 9
   }
  },
- "updatedAt": "2026-12-04T03:04:43+00:00"
+ "updatedAt": "2026-12-05T03:10:27+00:00"
 }
