@@ -922,25 +922,65 @@
    "thumbnail": "https://i.ytimg.com/vi/4uDM5vrNKSA/hqdefault.jpg",
    "attempts": 0,
    "hasTranscript": false,
-   "status": "pending"
+   "status": "ok",
+   "analysis": {
+    "summary": "최근 미국 기술주 급락은 시장의 과도한 미래 성장 기대치, 인텔의 4분기 실적 우려 및 빅테크의 본업 수익성 둔화, 그리고 11월 미국 중간선거를 앞둔 불확실성이 복합적으로 작용한 결과라고 분석합니다. 인텔과 엔비디아의 반도체 충격이 월요일 한국 증시에도 일부 전이되며 단기 변동성과 신용 매물 위험이 커질 수 있어 보수적인 대응이 필요하다고 조언합니다. 다만 기술주에서 방어주와 안전자산으로 자금이 이동하는 흐름 속에서, 하락장에서도 버티는 종목이나 올해 소외된 저평가 업종을 중심으로 분할 매수하는 전략을 제시합니다.",
+    "oneLiner": "반도체 쇼크와 선거 불확실성으로 단기 변동성 확대 우려.",
+    "mood": "bearish",
+    "predictions": [
+     {
+      "target": "코스피",
+      "symbol": "^KS11",
+      "direction": "down",
+      "confidence": 3,
+      "reason": "미국 증시에서 발생한 인텔·엔비디아발 반도체 쇼크가 월요일 한국 시장에도 일부 전이되며 추가 하락 및 신용 매물 출회 우려가 있다고 보았다.",
+      "base": {
+       "date": "2026-10-30",
+       "close": 5730.74
+      },
+      "grades": {
+       "d1": {
+        "date": "2026-11-02",
+        "close": 5859.08,
+        "changePct": 2.24,
+        "hit": false
+       },
+       "d3": {
+        "date": "2026-11-04",
+        "close": 5683.8,
+        "changePct": -0.82,
+        "hit": true
+       },
+       "d5": {
+        "date": "2026-11-06",
+        "close": 5059.69,
+        "changePct": -11.71,
+        "hit": true
+       }
+      }
+     }
+    ]
+   },
+   "analyzer": "gemini-app",
+   "analyzedAt": "2026-12-06T03:02:45+00:00"
   }
  ],
  "stats": {
   "d1": {
+   "graded": 22,
+   "hits": 18,
+   "misses": 4
+  },
+  "d3": {
    "graded": 21,
    "hits": 18,
    "misses": 3
   },
-  "d3": {
-   "graded": 20,
-   "hits": 17,
-   "misses": 3
-  },
   "d5": {
-   "graded": 20,
-   "hits": 11,
+   "graded": 21,
+   "hits": 12,
    "misses": 9
   }
  },
- "updatedAt": "2026-12-05T03:10:27+00:00"
+ "updatedAt": "2026-12-06T03:02:46+00:00"
 }
