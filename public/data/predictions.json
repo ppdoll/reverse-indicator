@@ -28,6 +28,12 @@
         "close": 150.57,
         "changePct": -0.76,
         "hit": true
+       },
+       "d3": {
+        "date": "2026-12-07",
+        "close": 130.87,
+        "changePct": -13.74,
+        "hit": true
        }
       }
      }
@@ -972,8 +978,8 @@
    "misses": 4
   },
   "d3": {
-   "graded": 21,
-   "hits": 18,
+   "graded": 22,
+   "hits": 19,
    "misses": 3
   },
   "d5": {
@@ -982,5 +988,5 @@
    "misses": 9
   }
  },
- "updatedAt": "2026-12-06T03:02:46+00:00"
+ "updatedAt": "2026-12-08T03:01:09+00:00"
 }
