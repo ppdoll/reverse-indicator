@@ -1,6 +1,47 @@
 {
  "videos": [
   {
+   "id": "v-5rQ197dJE",
+   "title": "어쩌다 코스피는 검은금요일이 된 걸까? (ft.유동성)",
+   "publishedAt": "2026-12-11T02:47:23+00:00",
+   "url": "https://www.youtube.com/watch?v=v-5rQ197dJE",
+   "thumbnail": "https://i.ytimg.com/vi/v-5rQ197dJE/hqdefault.jpg",
+   "status": "ok",
+   "analysis": {
+    "summary": "화자는 물가 상승과 연준의 추가 금리 인상 예고, 유동성 축소 우려, 그리고 외국인 순매도 지속으로 코스피가 큰 폭의 하락 압력을 받고 있다고 진단합니다. AI 투자 둔화와 데이터센터 자금 조달 리스크가 부각되는 가운데, 당분간은 보수적이고 안정적인 접근이 필요하다고 봅니다. 다만 물가 둔화나 외국인 저가 매수세 유입 시 반등 여지와 현금 창출력이 탄탄한 비(非)AI 업종에 대한 주목 가능성도 함께 언급합니다.",
+    "oneLiner": "유동성 축소와 외국인 매도 압력으로 당분간 보수적 관망이 필요한 장세",
+    "mood": "bearish",
+    "predictions": [
+     {
+      "target": "코스피",
+      "symbol": "^KS11",
+      "direction": "down",
+      "confidence": 4,
+      "reason": "외국인 순매도가 이어지고 반등 고점이 낮아지는 가운데 유동성 축소와 자사주 매입 여력 한계 등 하방 압력이 크게 작용하고 있기 때문입니다.",
+      "base": {
+       "date": "2026-12-10",
+       "close": 5351.09
+      },
+      "grades": {}
+     },
+     {
+      "target": "SK하이닉스",
+      "symbol": "000660.KS",
+      "direction": "down",
+      "confidence": 4,
+      "reason": "메모리 가격 하락 전망과 AI 관련 투자 우려 속에 주가 약세가 이어지고 하락폭이 반도체·AI 업종 중심으로 나타나고 있기 때문입니다.",
+      "base": {
+       "date": "2026-12-10",
+       "close": 1268000.0
+      },
+      "grades": {}
+     }
+    ]
+   },
+   "analyzer": "gemini-app",
+   "analyzedAt": "2026-12-11T03:02:49+00:00"
+  },
+  {
    "id": "qgrbRp3fAHE",
    "title": "무너지는 비트코인, 양자내성암호로 바꿔라 경고",
    "publishedAt": "2026-12-03T11:02:03+00:00",
@@ -994,5 +1035,5 @@
    "misses": 9
   }
  },
- "updatedAt": "2026-12-10T03:01:00+00:00"
+ "updatedAt": "2026-12-11T03:02:50+00:00"
 }
