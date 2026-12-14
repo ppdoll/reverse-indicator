@@ -1,6 +1,35 @@
 {
  "videos": [
   {
+   "id": "Jm6TTvIoFfE",
+   "title": "이정도면 증시가 반등할 때도 되지 않았나? (ft.데이터)",
+   "publishedAt": "2026-12-13T08:44:41+00:00",
+   "url": "https://www.youtube.com/watch?v=Jm6TTvIoFfE",
+   "thumbnail": "https://i.ytimg.com/vi/Jm6TTvIoFfE/hqdefault.jpg",
+   "status": "ok",
+   "analysis": {
+    "summary": "증시 하락의 주된 요인이던 긴축 우려가 채권 금리 진정과 함께 완화되는 흐름을 보이고 있으며, 조정 이후 공포에서 벗어나 반등이나 이성적인 대응을 모색할 시점이라고 봅니다. 다만 AI 투자 불안과 네오클라우드 파산 가능성 등 리스크가 남아 있으므로, 저가 칩 수혜가 예상되는 빅테크나 단기 수익이 기대되는 장비·건설 및 수출 업종 중 안전마진이 확보된 종목을 선별해 접근할 필요가 있습니다.",
+    "oneLiner": "긴축 우려 진정 속 조정 마무리 및 반등 기대",
+    "mood": "bullish",
+    "predictions": [
+     {
+      "target": "미국 빅테크 클라우드 기업",
+      "symbol": "MSFT",
+      "direction": "up",
+      "confidence": 3,
+      "reason": "경쟁 네오클라우드 약화 시 칩 가격 하락과 자금력을 바탕으로 클라우드 점유율이 확대될 수 있다고 보았기 때문입니다.",
+      "base": {
+       "date": "2026-12-11",
+       "close": 439.91
+      },
+      "grades": {}
+     }
+    ]
+   },
+   "analyzer": "gemini-app",
+   "analyzedAt": "2026-12-14T03:01:49+00:00"
+  },
+  {
    "id": "v-5rQ197dJE",
    "title": "어쩌다 코스피는 검은금요일이 된 걸까? (ft.유동성)",
    "publishedAt": "2026-12-11T02:47:23+00:00",
@@ -1049,5 +1078,5 @@
    "misses": 9
   }
  },
- "updatedAt": "2026-12-12T03:00:43+00:00"
+ "updatedAt": "2026-12-14T03:01:50+00:00"
 }
