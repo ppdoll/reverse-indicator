@@ -85,6 +85,8 @@
       </div>
     </section>
 
+    <div id="adTop" class="ad ad-top" aria-label="광고"></div>
+
     <div class="toolbar">
       <div>
         <h2>영상별 유튜버 예측 vs 실결과</h2>
@@ -101,6 +103,35 @@
     <p id="updated" class="muted"></p>
   </footer>
 
+  <aside id="adSide" class="ad ad-side" aria-label="광고"></aside>
+
   <script src="app.js"></script>
+  <script>
+    // 카카오 애드핏: 화면 폭에 맞는 광고 단위만 넣고 스크립트를 한 번 불러온다
+    (function () {
+      var w = window.innerWidth;
+      // 채울 광고가 없으면 자리를 접는다
+      window.adfitFail = function (el) { var box = el && el.closest(".ad"); if (box) box.classList.remove("on"); };
+      function unit(box, id, width, height) {
+        var ins = document.createElement("ins");
+        ins.className = "kakao_ad_area";
+        ins.style.display = "none";
+        ins.setAttribute("data-ad-unit", id);
+        ins.setAttribute("data-ad-width", width);
+        ins.setAttribute("data-ad-height", height);
+        ins.setAttribute("data-ad-onfail", "adfitFail");
+        box.appendChild(ins);
+        box.classList.add("on");
+      }
+      var top = document.getElementById("adTop");
+      if (w >= 768) unit(top, "DAN-euGgk7oqNwstZIoM", "728", "90");   // PC 가로 배너
+      else unit(top, "DAN-hFYVOLRJpo4W6RNQ", "320", "100");          // 모바일 배너
+      if (w >= 1600) unit(document.getElementById("adSide"), "DAN-XmzxkDpp0V4vUqC3", "160", "600"); // 넓은 PC 세로 배너
+      var s = document.createElement("script");
+      s.async = true;
+      s.src = "//t1.kakaocdn.net/kas/static/ba.min.js";
+      document.body.appendChild(s);
+    })();
+  </script>
 </body>
 </html>

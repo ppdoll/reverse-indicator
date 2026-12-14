@@ -173,6 +173,13 @@ main { padding: 24px 16px; }
 .interp.rev { color: #6ee7b7; font-weight: 600; }
 .interp.hit { color: #fcd34d; font-weight: 600; }
 
+/* 광고(카카오 애드핏) */
+.ad { display: none; }
+.ad.on { display: flex; justify-content: center; }
+.ad-top { margin: 28px auto 0; min-height: 90px; max-width: 100%; overflow: hidden; }
+.ad-side { position: fixed; top: 110px; left: calc(50% + 600px + 24px); width: 160px; z-index: 5; }
+@media (max-width: 767px) { .ad-top { min-height: 100px; } }
+
 .foot { padding: 32px 16px 48px; font-size: 12px; color: var(--muted); text-align: center; border-top: 1px solid var(--line); }
 
 @media (max-width: 980px) {
