@@ -1,6 +1,42 @@
 {
  "videos": [
   {
+   "id": "ojAR_JuwORA",
+   "title": "빅테크들은 왜 자기돈으로 AI데이터센터를 안 짓는 걸까?",
+   "publishedAt": "2026-12-14T12:59:43+00:00",
+   "url": "https://www.youtube.com/watch?v=ojAR_JuwORA",
+   "thumbnail": "https://i.ytimg.com/vi/ojAR_JuwORA/hqdefault.jpg",
+   "status": "ok",
+   "analysis": {
+    "summary": "빅테크들이 AI 데이터센터를 직접 짓지 않고 장기 임대(리스)를 활용하는 이유는 전력·송전망·부지 등 병목 속에서 시간 가치를 확보하고, 사용 개시 전까지 재무제표상 부채 인식을 미루며 자본을 효율적으로 쓰기 위해서입니다. 다만 2027년 이후 리스 개시와 함께 부채가 반영되고 투자 지출이 커지면 재무 부담이 커질 수 있으며, 특히 직접 투자를 늘린 오라클 등은 현금흐름과 부채 측면에서 리스크가 부각될 수 있습니다. 향후 증시는 투자 심리에 따라 리스크가 묻힐 수도, 오라클 등을 트리거로 불안이 커질 수도 있는 상황입니다.",
+    "oneLiner": "AI 투자 심리 회복과 부외부채 리스크 공존",
+    "mood": "neutral",
+    "predictions": [
+     {
+      "target": "오라클",
+      "symbol": "ORCL",
+      "direction": "down",
+      "confidence": 3,
+      "reason": "직접 투자 확대와 부채·이자 부담 증가, 현금흐름 악화 등으로 재무 취약성이 높고 AI 투자 불안이 커질 경우 시장에서 공격을 받거나 트리거가 될 수 있다고 언급했기 때문입니다.",
+      "base": {
+       "date": "2026-12-11",
+       "close": 97.18
+      },
+      "grades": {
+       "d1": {
+        "date": "2026-12-14",
+        "close": 98.6,
+        "changePct": 1.46,
+        "hit": false
+       }
+      }
+     }
+    ]
+   },
+   "analyzer": "gemini-app",
+   "analyzedAt": "2026-12-15T03:02:32+00:00"
+  },
+  {
    "id": "Jm6TTvIoFfE",
    "title": "이정도면 증시가 반등할 때도 되지 않았나? (ft.데이터)",
    "publishedAt": "2026-12-13T08:44:41+00:00",
@@ -22,7 +58,14 @@
        "date": "2026-12-11",
        "close": 439.91
       },
-      "grades": {}
+      "grades": {
+       "d1": {
+        "date": "2026-12-14",
+        "close": 428.19,
+        "changePct": -2.66,
+        "hit": false
+       }
+      }
      }
     ]
    },
@@ -1063,9 +1106,9 @@
  ],
  "stats": {
   "d1": {
-   "graded": 24,
+   "graded": 26,
    "hits": 20,
-   "misses": 4
+   "misses": 6
   },
   "d3": {
    "graded": 22,
@@ -1078,5 +1121,5 @@
    "misses": 9
   }
  },
- "updatedAt": "2026-12-14T03:01:50+00:00"
+ "updatedAt": "2026-12-15T03:02:34+00:00"
 }
