@@ -1,6 +1,22 @@
 {
  "videos": [
   {
+   "id": "SDaRQ2ag2uo",
+   "title": "모두의 AI가 알려준 삼전닉스 내년 주가",
+   "publishedAt": "2026-12-15T08:33:58+00:00",
+   "url": "https://www.youtube.com/watch?v=SDaRQ2ag2uo",
+   "thumbnail": "https://i.ytimg.com/vi/SDaRQ2ag2uo/hqdefault.jpg",
+   "status": "ok",
+   "analysis": {
+    "summary": "화자는 '모두의 AI' 모델들(SK 텔레콤 에이다 돌, 카카오 톡톡 박사, KT 이음 큐브)에 증시, 금리, 엔비디아, 삼성전자·SK하이닉스, 유가 및 맛집·여행 코스 등을 질문하며 성능을 비교·평가했습니다. 각 AI 모델이 내놓은 시나리오와 전망치를 소개하면서도, 화자 본인이 특정 상장 지수나 종목의 주가 방향을 단정적으로 예측하기보다는 AI 답변의 한계와 활용 가능성을 짚는 데 초점을 맞췄습니다.",
+    "oneLiner": "AI 시나리오와 변수 점검 중심, 단정 전망 없음",
+    "mood": "neutral",
+    "predictions": []
+   },
+   "analyzer": "gemini-app",
+   "analyzedAt": "2026-12-16T03:02:22+00:00"
+  },
+  {
    "id": "ojAR_JuwORA",
    "title": "빅테크들은 왜 자기돈으로 AI데이터센터를 안 짓는 걸까?",
    "publishedAt": "2026-12-14T12:59:43+00:00",
@@ -118,6 +134,12 @@
         "date": "2026-12-11",
         "close": 1165000.0,
         "changePct": -8.12,
+        "hit": true
+       },
+       "d3": {
+        "date": "2026-12-15",
+        "close": 1155000.0,
+        "changePct": -8.91,
         "hit": true
        }
       }
@@ -1111,8 +1133,8 @@
    "misses": 6
   },
   "d3": {
-   "graded": 22,
-   "hits": 19,
+   "graded": 23,
+   "hits": 20,
    "misses": 3
   },
   "d5": {
@@ -1121,5 +1143,5 @@
    "misses": 9
   }
  },
- "updatedAt": "2026-12-15T03:02:34+00:00"
+ "updatedAt": "2026-12-16T03:02:23+00:00"
 }
