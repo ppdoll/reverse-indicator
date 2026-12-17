@@ -44,6 +44,12 @@
         "close": 98.6,
         "changePct": 1.46,
         "hit": false
+       },
+       "d3": {
+        "date": "2026-12-16",
+        "close": 112.42,
+        "changePct": 15.68,
+        "hit": false
        }
       }
      }
@@ -80,6 +86,12 @@
         "close": 428.19,
         "changePct": -2.66,
         "hit": false
+       },
+       "d3": {
+        "date": "2026-12-16",
+        "close": 422.29,
+        "changePct": -4.01,
+        "hit": false
        }
       }
      }
@@ -115,6 +127,12 @@
         "date": "2026-12-11",
         "close": 5064.32,
         "changePct": -5.36,
+        "hit": true
+       },
+       "d3": {
+        "date": "2026-12-15",
+        "close": 5010.04,
+        "changePct": -6.37,
         "hit": true
        }
       }
@@ -1133,9 +1151,9 @@
    "misses": 6
   },
   "d3": {
-   "graded": 23,
-   "hits": 20,
-   "misses": 3
+   "graded": 26,
+   "hits": 21,
+   "misses": 5
   },
   "d5": {
    "graded": 22,
@@ -1143,5 +1161,5 @@
    "misses": 9
   }
  },
- "updatedAt": "2026-12-16T03:02:23+00:00"
+ "updatedAt": "2026-12-17T03:01:18+00:00"
 }
