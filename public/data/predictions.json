@@ -134,6 +134,12 @@
         "close": 5010.04,
         "changePct": -6.37,
         "hit": true
+       },
+       "d5": {
+        "date": "2026-12-17",
+        "close": 5153.66,
+        "changePct": -3.69,
+        "hit": true
        }
       }
      },
@@ -158,6 +164,12 @@
         "date": "2026-12-15",
         "close": 1155000.0,
         "changePct": -8.91,
+        "hit": true
+       },
+       "d5": {
+        "date": "2026-12-17",
+        "close": 1224000.0,
+        "changePct": -3.47,
         "hit": true
        }
       }
@@ -1156,10 +1168,10 @@
    "misses": 5
   },
   "d5": {
-   "graded": 22,
-   "hits": 13,
+   "graded": 24,
+   "hits": 15,
    "misses": 9
   }
  },
- "updatedAt": "2026-12-17T03:01:18+00:00"
+ "updatedAt": "2026-12-18T03:00:20+00:00"
 }
