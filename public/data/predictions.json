@@ -1,6 +1,22 @@
 {
  "videos": [
   {
+   "id": "Kg44J4JJYvo",
+   "title": "정부는 왜 한국은행을 이전시키려는 걸까?",
+   "publishedAt": "2026-12-20T09:49:19+00:00",
+   "url": "https://www.youtube.com/watch?v=Kg44J4JJYvo",
+   "thumbnail": "https://i.ytimg.com/vi/Kg44J4JJYvo/hqdefault.jpg",
+   "status": "ok",
+   "analysis": {
+    "summary": "정부의 한국은행 지방 이전 추진 배경과 양측의 명분·갈등을 분석한 영상이다. 직장·교육·인프라·투자 요인 때문에 수도권 집중 본능이 강해 공공기관 분산만으로는 효과가 제한적일 수 있으며, 중앙은행 독립성과 금융 네트워크 훼손 우려로 반발이 크다고 본다. 결국 밀어붙여도 포기해도 부작용이 생기는 딜레마 속에서 12월 23일 발표 이후의 전개를 지켜봐야 한다고 정리한다.",
+    "oneLiner": "한은 이전 갈등 속 지수·종목 방향성 부재",
+    "mood": "neutral",
+    "predictions": []
+   },
+   "analyzer": "gemini-app",
+   "analyzedAt": "2026-12-21T03:01:17+00:00"
+  },
+  {
    "id": "SDaRQ2ag2uo",
    "title": "모두의 AI가 알려준 삼전닉스 내년 주가",
    "publishedAt": "2026-12-15T08:33:58+00:00",
@@ -1185,5 +1201,5 @@
    "misses": 10
   }
  },
- "updatedAt": "2026-12-19T03:01:07+00:00"
+ "updatedAt": "2026-12-21T03:01:17+00:00"
 }
