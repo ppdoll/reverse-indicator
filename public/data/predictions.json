@@ -1,6 +1,61 @@
 {
  "videos": [
   {
+   "id": "LiiYbZnAiHU",
+   "title": "트럼프가 반도체 수출 통제법을 반대하는 이유(ft.희토류)",
+   "publishedAt": "2026-12-24T11:47:42+00:00",
+   "url": "https://www.youtube.com/watch?v=LiiYbZnAiHU",
+   "thumbnail": "https://i.ytimg.com/vi/LiiYbZnAiHU/hqdefault.jpg",
+   "status": "ok",
+   "analysis": {
+    "summary": "미국의 반도체 수출 통제 법안과 중국의 희토류 차단 맞대응 가능성이 거론되지만, 트럼프 대통령이 1월 3일 전까지 서명하지 않아 자동 소멸될 가능성이 높다고 봅니다. 다만 법안이 통과되거나 재발할 경우 엔비디아·ASML 등 반도체 장비·칩 기업이 타격을 받을 수 있으므로, 희토류 가격 조정 구간을 노린 헤지 전략을 검토할 필요가 있다고 설명합니다.",
+    "oneLiner": "법안 소멸 기대 속 반도체 리스크 대비 필요",
+    "mood": "neutral",
+    "predictions": [
+     {
+      "target": "엔비디아",
+      "symbol": "NVDA",
+      "direction": "down",
+      "confidence": 3,
+      "reason": "반도체 수출 통제 법안이 발효될 경우 중국 및 인근 지역 매출이 제한되며 타격을 받을 수 있다고 언급했습니다.",
+      "base": {
+       "date": "2026-12-23",
+       "close": 140.81
+      },
+      "grades": {
+       "d1": {
+        "date": "2026-12-24",
+        "close": 141.83,
+        "changePct": 0.72,
+        "hit": false
+       }
+      }
+     },
+     {
+      "target": "ASML",
+      "symbol": "ASML",
+      "direction": "down",
+      "confidence": 3,
+      "reason": "동맹국 규제까지 포함하는 법안이 적용되면 구형 장비 수출과 유지보수가 막혀 매출이 줄어들 수 있다고 봤습니다.",
+      "base": {
+       "date": "2026-12-23",
+       "close": 1365.01
+      },
+      "grades": {
+       "d1": {
+        "date": "2026-12-24",
+        "close": 1344.54,
+        "changePct": -1.5,
+        "hit": true
+       }
+      }
+     }
+    ]
+   },
+   "analyzer": "gemini-app",
+   "analyzedAt": "2026-12-25T03:02:32+00:00"
+  },
+  {
    "id": "p1f3c1Q0YAc",
    "title": "개인과 외국인이 엇갈린 코스피, 누가 맞는 걸까?",
    "publishedAt": "2026-12-23T02:19:11+00:00",
@@ -1222,9 +1277,9 @@
  ],
  "stats": {
   "d1": {
-   "graded": 27,
-   "hits": 21,
-   "misses": 6
+   "graded": 29,
+   "hits": 22,
+   "misses": 7
   },
   "d3": {
    "graded": 26,
@@ -1237,5 +1292,5 @@
    "misses": 10
   }
  },
- "updatedAt": "2026-12-24T03:01:23+00:00"
+ "updatedAt": "2026-12-25T03:02:33+00:00"
 }
