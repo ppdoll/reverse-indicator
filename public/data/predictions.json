@@ -1,6 +1,22 @@
 {
  "videos": [
   {
+   "id": "n8UsXd_WaVU",
+   "title": "누가 대한민국 경제를 망쳤는가",
+   "publishedAt": "2026-12-25T11:42:03+00:00",
+   "url": "https://www.youtube.com/watch?v=n8UsXd_WaVU",
+   "thumbnail": "https://i.ytimg.com/vi/n8UsXd_WaVU/hqdefault.jpg",
+   "status": "ok",
+   "analysis": {
+    "summary": "반도체 수출 착시와 자산 시장 위축, 고금리·원리금 상환 부담으로 체감 경기와 내수가 크게 악화됐다고 진단한다. 내년 증시는 미국 AI 수요 유지 여부에 달려 있으며, 지수 전반보다 불황형 방어주·정책 수혜주·턴어라운드 종목 중심의 분산 전략이 필요하다고 주장한다.",
+    "oneLiner": "내수 침체 속 선별·방어 포트폴리오 필수",
+    "mood": "bearish",
+    "predictions": []
+   },
+   "analyzer": "gemini-app",
+   "analyzedAt": "2026-12-26T03:04:55+00:00"
+  },
+  {
    "id": "LiiYbZnAiHU",
    "title": "트럼프가 반도체 수출 통제법을 반대하는 이유(ft.희토류)",
    "publishedAt": "2026-12-24T11:47:42+00:00",
@@ -1292,5 +1308,5 @@
    "misses": 10
   }
  },
- "updatedAt": "2026-12-25T03:02:33+00:00"
+ "updatedAt": "2026-12-26T03:04:56+00:00"
 }
